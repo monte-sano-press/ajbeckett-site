@@ -82,7 +82,7 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
   border-color: rgba(255, 255, 255, .28);
 }
 .testimonial-card blockquote, .testimonial-card cite { color: var(--brand-navy); }
-.reader-reactions h2, .info-box h4, .details a, .small-note a,
+.info-box h4, .details a, .small-note a,
 .form-note a, .social-btn, .secondary-links a, .price { color: var(--brand-navy); }
 .status-box p, .story-quote { border-left-color: var(--brand-coral); }
 .author-headshot { border-color: var(--brand-coral); box-shadow: 0 6px 18px rgba(243, 106, 96, .18); }
@@ -97,32 +97,49 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
   background: linear-gradient(to bottom, rgba(251, 248, 243, 0), var(--brand-soft-white));
 }
 
-/* Let the page change mood gradually instead of reading as a stack of panels. */
-.info-band, #about {
-  border: 0;
-  background: linear-gradient(145deg, #fcf6ef 0%, #fbf8f3 58%, #f4e9df 100%);
-}
+/* Editorial section rhythm: rich visual settings without stripping away the
+   information an emerging author site needs to communicate. */
 .reader-reactions {
+  position: relative;
+  overflow: hidden;
   border: 0;
-  padding: 6.75rem 0;
+  padding: 9rem 0 7rem;
   background: linear-gradient(
     to bottom,
     var(--brand-soft-white) 0%,
-    #e7e2dc 7%,
-    #697584 18%,
-    var(--brand-navy) 31%,
-    var(--brand-navy) 72%,
-    #697584 84%,
-    #e7e2dc 94%,
-    var(--brand-soft-white) 100%
+    #9ca4ae 8%,
+    #46576b 17%,
+    var(--brand-navy) 28%,
+    var(--brand-navy) 100%
   );
 }
-.reader-reactions .section-heading { margin-bottom: 3.4rem; }
+.reader-reactions .section-heading { margin-bottom: 3.8rem; }
+.reader-reactions h2 {
+  color: var(--brand-glacier);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, .28);
+}
+.reader-reactions .section-kicker {
+  font-size: 1.04rem;
+  letter-spacing: .25em;
+  color: var(--brand-coral);
+}
 .testimonial-grid { gap: 1.2rem; }
 .testimonial-card {
   border: 0;
   border-radius: 28px;
   box-shadow: 0 16px 34px rgba(5, 16, 29, .24);
+}
+.info-band {
+  border: 0;
+  padding-top: 8rem;
+  background: linear-gradient(
+    to bottom,
+    var(--brand-navy) 0%,
+    #334457 7%,
+    #cfc9c2 17%,
+    var(--brand-soft-white) 29%,
+    var(--brand-soft-white) 100%
+  );
 }
 .info-card, .about-card, .contact-card {
   border-color: transparent;
@@ -131,6 +148,50 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
 .info-box, .playlist-callout, .support-box, .wrapping-panel, .promo-panel {
   border-color: transparent;
   box-shadow: 0 10px 26px rgba(55, 40, 27, .05);
+}
+.footer-copy { color: var(--brand-coral); }
+
+/* Harlow gets an identifiable setting instead of an empty cream field. */
+#books {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 8% 15%, rgba(243, 106, 96, .2), transparent 30rem),
+    radial-gradient(circle at 94% 80%, rgba(168, 219, 242, .5), transparent 32rem),
+    linear-gradient(135deg, #fff2e7 0%, var(--brand-soft-white) 55%, #eef6f8 100%);
+}
+#books::before {
+  content: "Harlow University  •  1996";
+  position: absolute;
+  top: 2.2rem;
+  right: max(2rem, calc((100% - var(--max)) / 2));
+  z-index: 0;
+  color: rgba(19, 32, 53, .12);
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(.7rem, 1.1vw, .9rem);
+  font-weight: 700;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+}
+#books .container { position: relative; z-index: 1; }
+#books .book-card {
+  border-color: rgba(19, 32, 53, .07);
+  background: rgba(255, 253, 249, .72);
+  box-shadow: 0 22px 45px rgba(55, 40, 27, .1);
+}
+#contact {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 92% 8%, rgba(243, 106, 96, .2), transparent 27rem),
+    radial-gradient(ellipse at 5% 90%, rgba(168, 219, 242, .38), transparent 29rem),
+    linear-gradient(145deg, #fcf1e7 0%, var(--brand-soft-white) 72%);
+}
+#about {
+  border: 0;
+  background: linear-gradient(125deg, #edf6f8 0%, var(--brand-soft-white) 48%, #fff0e7 100%);
+}
+#contact .contact-card, #about .about-card {
+  background: rgba(255, 250, 245, .82);
 }
 .bottom-cta, footer, .footer { background: var(--brand-navy); color: var(--brand-soft-white); }
 footer, .footer { color: var(--brand-glacier); }
