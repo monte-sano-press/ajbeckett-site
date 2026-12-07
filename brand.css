@@ -160,19 +160,6 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
     radial-gradient(circle at 94% 80%, rgba(168, 219, 242, .5), transparent 32rem),
     linear-gradient(135deg, #fff2e7 0%, var(--brand-soft-white) 55%, #eef6f8 100%);
 }
-#books::before {
-  content: "Harlow University  •  1996";
-  position: absolute;
-  top: 2.2rem;
-  right: max(2rem, calc((100% - var(--max)) / 2));
-  z-index: 0;
-  color: rgba(19, 32, 53, .12);
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(.7rem, 1.1vw, .9rem);
-  font-weight: 700;
-  letter-spacing: .28em;
-  text-transform: uppercase;
-}
 #books .container { position: relative; z-index: 1; }
 #books .book-card {
   border-color: rgba(19, 32, 53, .07);
