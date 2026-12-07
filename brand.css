@@ -218,3 +218,52 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .nav-links { background: var(--brand-navy); }
   #books { background-size: auto 100%; }
 }
+
+/* Homepage as a concise author landing page. */
+.landing-main { overflow: hidden; }
+.landing-feature {
+  position: relative;
+  padding: clamp(4.5rem, 8vw, 7.5rem) 0;
+  background:
+    radial-gradient(ellipse at 8% 75%, rgba(168, 219, 242, .34), transparent 28rem),
+    linear-gradient(135deg, #fff6ef 0%, var(--brand-soft-white) 62%, #eaf4f7 100%);
+}
+.landing-feature-grid {
+  display: grid;
+  grid-template-columns: minmax(230px, 360px) minmax(0, 620px);
+  align-items: center;
+  justify-content: center;
+  gap: clamp(2.5rem, 7vw, 7rem);
+}
+.landing-cover { display: block; max-width: 310px; margin: 0 auto; }
+.landing-cover img { display: block; width: 100%; border-radius: 6px; box-shadow: 0 28px 50px rgba(31, 25, 31, .22); }
+.landing-feature-copy h2 { font-size: clamp(3rem, 5.6vw, 5.2rem); margin: .2rem 0 1rem; }
+.landing-feature-copy p { max-width: 600px; color: var(--muted); font-size: 1.06rem; line-height: 1.75; }
+.landing-feature-copy .landing-lede { color: var(--brand-navy); font-size: clamp(1.2rem, 2vw, 1.48rem); line-height: 1.55; }
+.landing-eyebrow { margin: 0; color: var(--brand-coral); font: 700 .78rem/1.3 Inter, sans-serif; letter-spacing: .19em; text-transform: uppercase; }
+.landing-actions { display: flex; align-items: center; gap: .85rem 1.05rem; flex-wrap: wrap; margin-top: 2rem; }
+.text-link { color: var(--brand-navy); font: 700 .83rem/1 Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.landing-explore { padding: clamp(4.5rem, 8vw, 7rem) 0; background: var(--brand-navy); }
+.landing-explore .section-heading { text-align: center; margin-bottom: 2.7rem; }
+.landing-explore h2 { color: var(--brand-soft-white); font-size: clamp(2.4rem, 4vw, 3.8rem); margin: .45rem 0 0; }
+.landing-link-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.landing-link-card { min-height: 160px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid rgba(168, 219, 242, .4); border-radius: 18px; color: var(--brand-soft-white); background: rgba(255,255,255,.06); transition: background .2s ease, transform .2s ease; }
+.landing-link-card:hover { background: rgba(168, 219, 242, .16); transform: translateY(-3px); }
+.landing-link-card span { font: 700 1.3rem/1.2 'Playfair Display', serif; }
+.landing-link-card small { color: var(--brand-glacier); font: 500 .82rem/1.4 Inter, sans-serif; }
+.landing-quote { padding: clamp(4.5rem, 8vw, 7rem) 0; text-align: center; background: linear-gradient(140deg, #fff1eb 0%, #f5e4e9 100%); }
+.landing-quote blockquote { max-width: 860px; margin: 1.25rem auto .85rem; color: var(--brand-navy); font: 700 clamp(1.75rem, 3.3vw, 3.1rem)/1.22 'Playfair Display', serif; }
+.landing-quote cite { color: var(--muted); font: 700 .78rem/1 Inter, sans-serif; letter-spacing: .15em; text-transform: uppercase; font-style: normal; }
+
+@media (max-width: 800px) {
+  .landing-feature-grid { grid-template-columns: 1fr; text-align: center; }
+  .landing-cover { max-width: 240px; }
+  .landing-feature-copy { max-width: 620px; margin: 0 auto; }
+  .landing-actions { justify-content: center; }
+  .landing-link-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 500px) {
+  .landing-link-grid { grid-template-columns: 1fr; }
+  .landing-link-card { min-height: 112px; }
+}
