@@ -156,14 +156,17 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(circle at 8% 15%, rgba(243, 106, 96, .2), transparent 30rem),
-    radial-gradient(circle at 94% 80%, rgba(168, 219, 242, .5), transparent 32rem),
-    linear-gradient(135deg, #fff2e7 0%, var(--brand-soft-white) 55%, #eef6f8 100%);
+    linear-gradient(rgba(251, 248, 243, .2), rgba(251, 248, 243, .2)),
+    url('harlow-campus.png');
+  background-color: #f5e9e7;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
 }
 #books .container { position: relative; z-index: 1; }
 #books .book-card {
   border-color: rgba(19, 32, 53, .07);
-  background: rgba(255, 253, 249, .72);
+  background: rgba(255, 253, 249, .84);
   box-shadow: 0 22px 45px rgba(55, 40, 27, .1);
 }
 #contact {
@@ -194,4 +197,5 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (max-width: 700px) {
   .brand-wordmark { width: 204px; }
   .nav-links { background: var(--brand-navy); }
+  #books { background-size: auto 100%; }
 }
