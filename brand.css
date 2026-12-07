@@ -1,0 +1,149 @@
+/* A.J. Beckett brand system - shared by all permanent public pages. */
+:root {
+  --brand-navy: #132035;
+  --brand-coral: #F36A60;
+  --brand-glacier: #A8DBF2;
+  --brand-soft-white: #FBF8F3;
+
+  --bg: var(--brand-soft-white);
+  --surface: #fcf6ef;
+  --text: #292522;
+  --muted: #6b625b;
+  --accent: var(--brand-coral);
+  --accent-dark: #c64d46;
+  --border: #e6ddd4;
+  --soft: var(--brand-soft-white);
+  --dark: var(--brand-navy);
+}
+
+/* Header and navigation */
+nav {
+  background: rgba(19, 32, 53, .97);
+  border-bottom-color: rgba(168, 219, 242, .32);
+}
+.brand { gap: 0; }
+.brand-wordmark { display: block; width: 292px; height: auto; }
+.brand-text, .nav-quick-links a, .nav-links a,
+.nav-toggle-line, .nav-toggle span {
+  color: var(--brand-coral);
+}
+.nav-toggle-line, .nav-toggle span { background: var(--brand-coral); }
+.nav-toggle {
+  background: transparent;
+  border-color: rgba(168, 219, 242, .58);
+}
+.nav-toggle:hover { background: rgba(168, 219, 242, .12); }
+.nav-quick-links a:hover, .nav-links a:hover { color: var(--brand-glacier); }
+.nav-links {
+  background: var(--brand-navy);
+  border-color: rgba(168, 219, 242, .32);
+}
+.nav-links a { border-bottom-color: rgba(168, 219, 242, .22); }
+.nav-links a:hover { background: rgba(168, 219, 242, .1); }
+.nav-links .nav-business-link { border-top-color: rgba(168, 219, 242, .5); }
+.nav-instagram-icon { filter: none; }
+
+/* Calls to action */
+.btn-primary, .button:not(.light):not(.outline),
+.checkout-btn, .submit-btn, .add-to-cart-btn {
+  background: var(--brand-coral) !important;
+  color: var(--brand-navy) !important;
+  border-color: var(--brand-coral) !important;
+}
+.btn-primary:hover, .button:not(.light):not(.outline):hover,
+.checkout-btn:hover, .submit-btn:hover, .add-to-cart-btn:hover {
+  background: #ff8178 !important;
+}
+.btn-secondary, .btn-soft, .button.outline {
+  color: var(--brand-navy) !important;
+  background: #e4f3fa !important;
+  border-color: var(--brand-glacier) !important;
+}
+.btn-secondary:hover, .btn-soft:hover, .button.outline:hover { background: var(--brand-glacier) !important; }
+
+/* Typography, panels, and supporting accents */
+h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
+.thank-you-card h1, .support-box h2, .order-copy h1, .page-hero h1,
+.book-title, .section-title { color: var(--brand-navy); }
+.hero h1, .hero h2, .hero .section-title,
+.bottom-cta h2 { color: var(--brand-soft-white); }
+.book-label, .section-kicker, .eyebrow, .story-tag { color: #3f86a9; }
+.info-band, #about, .support-box, .promo-panel, .story,
+.testimonials, .wrapping-panel { background: var(--brand-soft-white); }
+.reader-reactions {
+  background: var(--brand-navy);
+  border-color: rgba(168, 219, 242, .32);
+}
+.reader-reactions h2 { color: var(--brand-glacier); }
+.reader-reactions .section-kicker { color: var(--brand-coral); }
+.reader-reactions h2 { font-size: clamp(2.8rem, 5.4vw, 4.35rem); }
+.testimonial-card {
+  background: var(--brand-glacier);
+  border-color: rgba(255, 255, 255, .28);
+}
+.testimonial-card blockquote, .testimonial-card cite { color: var(--brand-navy); }
+.reader-reactions h2, .info-box h4, .details a, .small-note a,
+.form-note a, .social-btn, .secondary-links a, .price { color: var(--brand-navy); }
+.status-box p, .story-quote { border-left-color: var(--brand-coral); }
+.author-headshot { border-color: var(--brand-coral); box-shadow: 0 6px 18px rgba(243, 106, 96, .18); }
+
+/* Keep dark sections aligned to the physical display. */
+.hero {
+  background-color: var(--brand-navy);
+  background-image: linear-gradient(rgba(24, 29, 38, .54), rgba(24, 29, 38, .48)), url('barn-hero.JPG');
+}
+.hero::after {
+  height: 230px;
+  background: linear-gradient(to bottom, rgba(251, 248, 243, 0), var(--brand-soft-white));
+}
+
+/* Let the page change mood gradually instead of reading as a stack of panels. */
+.info-band, #about {
+  border: 0;
+  background: linear-gradient(145deg, #fcf6ef 0%, #fbf8f3 58%, #f4e9df 100%);
+}
+.reader-reactions {
+  border: 0;
+  padding: 6.75rem 0;
+  background: linear-gradient(
+    to bottom,
+    var(--brand-soft-white) 0%,
+    #e7e2dc 7%,
+    #697584 18%,
+    var(--brand-navy) 31%,
+    var(--brand-navy) 72%,
+    #697584 84%,
+    #e7e2dc 94%,
+    var(--brand-soft-white) 100%
+  );
+}
+.reader-reactions .section-heading { margin-bottom: 3.4rem; }
+.testimonial-grid { gap: 1.2rem; }
+.testimonial-card {
+  border: 0;
+  border-radius: 28px;
+  box-shadow: 0 16px 34px rgba(5, 16, 29, .24);
+}
+.info-card, .about-card, .contact-card {
+  border-color: transparent;
+  box-shadow: 0 16px 38px rgba(55, 40, 27, .07);
+}
+.info-box, .playlist-callout, .support-box, .wrapping-panel, .promo-panel {
+  border-color: transparent;
+  box-shadow: 0 10px 26px rgba(55, 40, 27, .05);
+}
+.bottom-cta, footer, .footer { background: var(--brand-navy); color: var(--brand-soft-white); }
+footer, .footer { color: var(--brand-glacier); }
+.footer-copy, .footer a { color: var(--brand-glacier); }
+.footer-logo { filter: none; opacity: 1; }
+
+/* Clear keyboard focus is retained on the new dark navigation. */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--brand-glacier);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .brand-wordmark { width: 204px; }
+  .nav-links { background: var(--brand-navy); }
+}
