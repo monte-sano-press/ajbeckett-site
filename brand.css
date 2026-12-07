@@ -142,16 +142,28 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
   );
 }
 
-/* Becoming has its own illustrated setting, distinct from the wider Harlow campus. */
+/* Becoming gets an illustrated companion rather than copy laid over its characters. */
 #becoming-details {
-  position: relative;
+  display: grid;
+  grid-template-columns: minmax(300px, .82fr) minmax(0, 1.18fr);
+  padding: 0;
   overflow: hidden;
-  background:
-    linear-gradient(rgba(255, 248, 241, .68), rgba(255, 248, 241, .76)),
-    url('becoming-library.webp') center 58% / cover no-repeat;
+  background: #f6e5df;
 }
-#becoming-details .container { position: relative; z-index: 1; }
+#becoming-details .becoming-library-art {
+  min-height: 680px;
+  background: url('becoming-library.webp') center bottom / cover no-repeat;
+}
+#becoming-details .container {
+  width: auto;
+  margin: 0;
+  padding: clamp(4rem, 7vw, 7rem) clamp(1.5rem, 5vw, 5rem);
+  display: flex;
+  align-items: center;
+}
 #becoming-details .info-card {
+  width: min(100%, 860px);
+  margin: 0;
   background: rgba(255, 253, 249, .89);
 }
 .info-card, .about-card, .contact-card {
@@ -183,13 +195,6 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
   box-shadow: 0 22px 45px rgba(55, 40, 27, .1);
 }
 
-/* A brief visual pause carries the book section into reader reactions. */
-.becoming-interlude {
-  height: clamp(180px, 20vw, 330px);
-  background:
-    linear-gradient(to bottom, rgba(19, 32, 53, 0) 58%, rgba(19, 32, 53, .38)),
-    url('becoming-flatlay.jpg') center 52% / cover no-repeat;
-}
 #contact {
   position: relative;
   background:
@@ -219,5 +224,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .brand-wordmark { width: 204px; }
   .nav-links { background: var(--brand-navy); }
   #books { background-size: auto 100%; }
-  .becoming-interlude { height: 150px; }
+  #becoming-details { grid-template-columns: 1fr; }
+  #becoming-details .becoming-library-art { min-height: 470px; background-size: cover; }
+  #becoming-details .container { padding: 3.5rem 1rem; }
 }
