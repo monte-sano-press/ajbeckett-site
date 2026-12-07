@@ -141,6 +141,19 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
     var(--brand-soft-white) 100%
   );
 }
+
+/* Becoming has its own illustrated setting, distinct from the wider Harlow campus. */
+#becoming-details {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(255, 248, 241, .68), rgba(255, 248, 241, .76)),
+    url('becoming-library.webp') center 58% / cover no-repeat;
+}
+#becoming-details .container { position: relative; z-index: 1; }
+#becoming-details .info-card {
+  background: rgba(255, 253, 249, .89);
+}
 .info-card, .about-card, .contact-card {
   border-color: transparent;
   box-shadow: 0 16px 38px rgba(55, 40, 27, .07);
@@ -168,6 +181,14 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
   border-color: rgba(19, 32, 53, .07);
   background: rgba(255, 253, 249, .84);
   box-shadow: 0 22px 45px rgba(55, 40, 27, .1);
+}
+
+/* A brief visual pause carries the book section into reader reactions. */
+.becoming-interlude {
+  height: clamp(180px, 20vw, 330px);
+  background:
+    linear-gradient(to bottom, rgba(19, 32, 53, 0) 58%, rgba(19, 32, 53, .38)),
+    url('becoming-flatlay.jpg') center 52% / cover no-repeat;
 }
 #contact {
   position: relative;
@@ -198,4 +219,5 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .brand-wordmark { width: 204px; }
   .nav-links { background: var(--brand-navy); }
   #books { background-size: auto 100%; }
+  .becoming-interlude { height: 150px; }
 }
