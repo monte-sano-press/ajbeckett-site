@@ -21,12 +21,7 @@ nav {
   background: rgba(19, 32, 53, .97);
   border-bottom-color: rgba(168, 219, 242, .32);
 }
-.brand { gap: .8rem; }
-.brand-seal {
-  width: 68px;
-  height: 68px;
-  transform: none;
-}
+.brand { gap: 0; }
 .brand-wordmark { display: block; width: 292px; height: auto; }
 .brand-text, .nav-quick-links a, .nav-links a,
 .nav-toggle-line, .nav-toggle span {
@@ -51,14 +46,13 @@ nav {
 /* Calls to action */
 .btn-primary, .button:not(.light):not(.outline),
 .checkout-btn, .submit-btn, .add-to-cart-btn {
-  background: var(--brand-navy) !important;
-  color: var(--brand-coral) !important;
+  background: var(--brand-coral) !important;
+  color: var(--brand-navy) !important;
   border-color: var(--brand-coral) !important;
 }
 .btn-primary:hover, .button:not(.light):not(.outline):hover,
 .checkout-btn:hover, .submit-btn:hover, .add-to-cart-btn:hover {
-  background: var(--brand-coral) !important;
-  color: var(--brand-navy) !important;
+  background: #ff8178 !important;
 }
 .btn-secondary, .btn-soft, .button.outline {
   color: var(--brand-navy) !important;
@@ -110,20 +104,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 @media (max-width: 700px) {
-  .brand { gap: .55rem; }
-  .brand-seal { width: 50px; height: 50px; }
   .brand-wordmark { width: 204px; }
   .nav-links { background: var(--brand-navy); }
-}
-
-/* A quiet navy frame on wider screens connects the light content area to the
-   permanent navy navigation and footer without constraining mobile layouts. */
-@media (min-width: 1200px) {
-  body { background: var(--brand-navy); }
-  main {
-    max-width: 1320px;
-    margin: 0 auto;
-    background: var(--brand-soft-white);
-    box-shadow: 0 0 0 1px rgba(168, 219, 242, .16);
-  }
 }
