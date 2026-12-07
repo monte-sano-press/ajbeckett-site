@@ -89,6 +89,7 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
 
 /* Keep dark sections aligned to the physical display. */
 .hero {
+  border-bottom: 0;
   background-color: var(--brand-navy);
   background-image: linear-gradient(rgba(24, 29, 38, .54), rgba(24, 29, 38, .48)), url('barn-hero.JPG');
 }
@@ -106,7 +107,7 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
   padding: 9rem 0 7rem;
   background: linear-gradient(
     to bottom,
-    var(--brand-soft-white) 0%,
+    #f9f1eb 0%,
     #9ca4ae 8%,
     #46576b 17%,
     var(--brand-navy) 28%,
@@ -150,6 +151,7 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
   border-color: transparent;
   box-shadow: 0 10px 26px rgba(55, 40, 27, .05);
 }
+footer { border-top: 0; }
 .footer-copy { color: var(--brand-coral); }
 
 /* Harlow gets an identifiable setting instead of an empty cream field. */
@@ -171,6 +173,14 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
   background-size: 100% auto;
 }
 #books .container { position: relative; z-index: 1; }
+#books::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 10rem;
+  background: linear-gradient(to bottom, rgba(249, 241, 235, 0), #f9f1eb 100%);
+  pointer-events: none;
+}
 #books .book-card {
   border-color: rgba(19, 32, 53, .07);
   background: rgba(255, 253, 249, .84);
@@ -182,18 +192,19 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
   background:
     radial-gradient(ellipse at 92% 8%, rgba(243, 106, 96, .2), transparent 27rem),
     radial-gradient(ellipse at 5% 90%, rgba(168, 219, 242, .38), transparent 29rem),
-    linear-gradient(145deg, #fcf1e7 0%, var(--brand-soft-white) 72%);
+    linear-gradient(to bottom, var(--brand-soft-white) 0%, #fcf1e7 15rem, var(--brand-soft-white) 100%);
 }
 #about {
   border: 0;
-  background: linear-gradient(125deg, #edf6f8 0%, var(--brand-soft-white) 48%, #fff0e7 100%);
+  background: linear-gradient(to bottom, var(--brand-soft-white) 0%, #edf6f8 11rem, var(--brand-soft-white) 58%, #fff0e7 100%);
 }
 #contact .contact-card, #about .about-card {
   background: rgba(255, 250, 245, .82);
 }
 .bottom-cta, footer, .footer { background: var(--brand-navy); color: var(--brand-soft-white); }
 footer, .footer { color: var(--brand-glacier); }
-.footer-copy, .footer a { color: var(--brand-glacier); }
+footer .footer-copy { color: var(--brand-coral); }
+.footer a { color: var(--brand-glacier); }
 .footer-logo { filter: none; opacity: 1; }
 
 /* Clear keyboard focus is retained on the new dark navigation. */
