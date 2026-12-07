@@ -6,7 +6,7 @@
   --brand-soft-white: #FBF8F3;
 
   --bg: var(--brand-soft-white);
-  --surface: #fffdf9;
+  --surface: #fcf6ef;
   --text: #292522;
   --muted: #6b625b;
   --accent: var(--brand-coral);
@@ -82,6 +82,12 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
 }
 .reader-reactions h2 { color: var(--brand-glacier); }
 .reader-reactions .section-kicker { color: var(--brand-coral); }
+.reader-reactions h2 { font-size: clamp(2.8rem, 5.4vw, 4.35rem); }
+.testimonial-card {
+  background: var(--brand-glacier);
+  border-color: rgba(255, 255, 255, .28);
+}
+.testimonial-card blockquote, .testimonial-card cite { color: var(--brand-navy); }
 .reader-reactions h2, .info-box h4, .details a, .small-note a,
 .form-note a, .social-btn, .secondary-links a, .price { color: var(--brand-navy); }
 .status-box p, .story-quote { border-left-color: var(--brand-coral); }
@@ -108,4 +114,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .brand-seal { width: 50px; height: 50px; }
   .brand-wordmark { width: 204px; }
   .nav-links { background: var(--brand-navy); }
+}
+
+/* A quiet navy frame on wider screens connects the light content area to the
+   permanent navy navigation and footer without constraining mobile layouts. */
+@media (min-width: 1200px) {
+  body { background: var(--brand-navy); }
+  main {
+    max-width: 1320px;
+    margin: 0 auto;
+    background: var(--brand-soft-white);
+    box-shadow: 0 0 0 1px rgba(168, 219, 242, .16);
+  }
 }
