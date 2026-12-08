@@ -91,8 +91,11 @@ h1, h2, h3, h4, .brand-text, .read-copy h1, .chapter-card h2,
 .hero {
   border-bottom: 0;
   background-color: var(--brand-navy);
-  background-image: linear-gradient(rgba(24, 29, 38, .54), rgba(24, 29, 38, .48)), url('barn-hero.JPG');
+  background-image: linear-gradient(rgba(19, 32, 53, .48), rgba(19, 32, 53, .62)), url('harlow-campus.webp');
+  background-size: cover;
+  background-position: center 42%;
 }
+.hero-tagline { margin: 0; color: var(--brand-glacier); font: 600 clamp(1.15rem, 2.3vw, 1.65rem)/1.3 Inter, sans-serif; letter-spacing: .08em; }
 .hero::after {
   height: 230px;
   background: linear-gradient(to bottom, rgba(251, 248, 243, 0), var(--brand-soft-white));
@@ -243,6 +246,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .landing-feature-copy h2 { font-size: clamp(3rem, 5.6vw, 5.2rem); margin: .2rem 0 1rem; }
 .landing-feature-copy p { max-width: 600px; color: var(--muted); font-size: 1.06rem; line-height: 1.75; }
 .landing-feature-copy .landing-lede { color: var(--brand-navy); font-size: clamp(1.2rem, 2vw, 1.48rem); line-height: 1.55; }
+.landing-book-tagline { margin: -.45rem 0 1.15rem; color: var(--brand-coral) !important; font: 700 .88rem/1.3 Inter, sans-serif !important; letter-spacing: .16em; text-transform: uppercase; }
 .landing-eyebrow { margin: 0; color: var(--brand-coral); font: 700 .78rem/1.3 Inter, sans-serif; letter-spacing: .19em; text-transform: uppercase; }
 .landing-actions { display: flex; align-items: center; gap: .85rem 1.05rem; flex-wrap: wrap; margin-top: 2rem; }
 .text-link { color: var(--brand-navy); font: 700 .83rem/1 Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
@@ -252,8 +256,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .landing-next-copy p { max-width: 620px; color: var(--muted); font-size: 1.05rem; line-height: 1.72; }
 .landing-next-copy .btn { margin-top: .8rem; }
 .landing-preorder-note { color: var(--brand-navy) !important; font: 700 .82rem/1.4 Inter, sans-serif !important; letter-spacing: .05em; }
-.landing-next-cover { max-width: 280px; margin: 0 auto; }
-.landing-next-cover img { display: block; width: 100%; border-radius: 6px; box-shadow: 0 25px 46px rgba(31, 25, 31, .18); }
+.landing-next-cover { width: min(100%, 280px); aspect-ratio: 1 / 1.15; margin: 0 auto; display: grid; place-items: center; text-align: center; color: var(--brand-glacier); background: var(--brand-navy); border-radius: 12px; box-shadow: 0 25px 46px rgba(31, 25, 31, .18); font: 700 1rem/1.5 Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
 .landing-explore { padding: clamp(4.5rem, 8vw, 7rem) 0; background: var(--brand-navy); }
 .landing-explore .section-heading { text-align: center; margin-bottom: 2.7rem; }
 .landing-explore h2 { color: var(--brand-soft-white); font-size: clamp(2.4rem, 4vw, 3.8rem); margin: .45rem 0 0; }
@@ -267,6 +270,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .landing-quote cite { color: var(--muted); font: 700 .78rem/1 Inter, sans-serif; letter-spacing: .15em; text-transform: uppercase; font-style: normal; }
 
 @media (max-width: 800px) {
+  .hero { background-position: 62% center; }
+  .hero-inner { padding-top: 4rem; padding-bottom: 4rem; }
   .landing-feature-grid { grid-template-columns: 1fr; text-align: center; }
   .landing-next-grid { grid-template-columns: 1fr; text-align: center; }
   .landing-cover { max-width: 240px; }
