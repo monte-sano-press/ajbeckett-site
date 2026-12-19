@@ -142,3 +142,25 @@ nav {
       rgba(19,32,53,.65)), url('/barn-hero.JPG');
   }
 }
+
+/* Header title from the supplied A.J. Beckett artwork. */
+nav { background: #11263F; }
+.brand-graphic {
+  position: relative;
+  display: block;
+  width: 248px;
+  aspect-ratio: 3.42;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+.brand-graphic img {
+  position: absolute;
+  width: 125%;
+  max-width: none;
+  height: auto;
+  left: -12.2%;
+  top: -86%;
+}
+@media (max-width: 700px) {
+  .brand-graphic { width: 180px; }
+}
