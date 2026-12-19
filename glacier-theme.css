@@ -90,3 +90,55 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     background-position: 65% center;
   }
 }
+
+/* Warmer palette study */
+:root {
+  --bg: #B9DCEB;
+  --surface: #FFF3E5;
+  --soft: #A8D3E7;
+  --border: #86B8CE;
+  --muted: #30465A;
+  --cream: #FFF3E5;
+}
+nav {
+  background: var(--brand-navy);
+  border-bottom-color: #304A65;
+}
+.brand-text, .nav-quick-links a, .nav-links a { color: var(--cream); }
+.nav-toggle { background: #20344D; border-color: #54738D; }
+.nav-toggle-line { background: var(--brand-glacier); }
+.nav-links { background: var(--brand-navy); border-color: #54738D; }
+.nav-links a:hover, .nav-quick-links a:hover { color: var(--brand-glacier); }
+.nav-links a:hover { background: #20344D; }
+.home-hero {
+  background-color: var(--brand-navy);
+  background-image: linear-gradient(90deg, rgba(19,32,53,.94) 0%,
+    rgba(19,32,53,.82) 37%, rgba(34,38,48,.38) 68%,
+    rgba(34,38,48,.12) 100%), url('/barn-hero.JPG');
+  color: var(--cream);
+}
+.home-hero h1 { color: var(--cream); text-shadow: 0 2px 16px rgba(0,0,0,.22); }
+.home-hero::after { background: linear-gradient(to bottom, rgba(185,220,235,0), var(--bg)); }
+#books { background: var(--cream); }
+.book-card, .testimonial-card, .info-card, .about-card, .contact-card,
+.info-box, .playlist-callout, .support-box, .promo-panel, .wrapping-panel,
+.chapter-card, .thank-you-card { background-color: var(--cream); }
+.reader-reactions { background: var(--brand-navy); }
+.reader-reactions h2 { color: var(--cream); }
+.reader-reactions .section-kicker { color: var(--brand-coral); }
+#about, #contact, .info-band, .chapter-shell { background-color: var(--bg); }
+.btn-secondary, .btn-soft { background: var(--cream); border-color: #86B8CE; }
+.btn-secondary:hover, .btn-soft:hover { background: #F1DEC8; }
+.contact-form input, .contact-form textarea { background: #FFFAF3; }
+.preorder-hero, .bookclub-hero, .wholesale-hero {
+  background-image: linear-gradient(rgba(255,243,229,.86), rgba(255,243,229,.94)), url('/barn-hero.JPG');
+}
+.read-hero, .thank-you-hero {
+  background-image: linear-gradient(rgba(255,243,229,.86), rgba(255,243,229,.96)), url('/barn-hero.JPG');
+}
+@media (max-width: 800px) {
+  .home-hero {
+    background-image: linear-gradient(90deg, rgba(19,32,53,.91),
+      rgba(19,32,53,.65)), url('/barn-hero.JPG');
+  }
+}
