@@ -206,3 +206,32 @@ body { background: var(--section-blue); }
   background: linear-gradient(to bottom, transparent, var(--section-blue));
 }
 footer { border-top: 0; }
+
+/* Soft midnight for selected features, with light sections between. */
+:root { --midnight-soft: #24384d; --midnight-card: #30475e; --midnight-cream: #fff4e8; }
+.reader-reactions {
+  background: linear-gradient(180deg, var(--section-blue) 0%, var(--midnight-soft) 8%, var(--midnight-soft) 92%, #e7f2f6 100%);
+  color: var(--midnight-cream);
+  padding-top: 5.5rem;
+  padding-bottom: 5.5rem;
+}
+.reader-reactions h2 { color: var(--midnight-cream); }
+.reader-reactions .section-kicker { color: #ff8c7e; }
+.reader-reactions .testimonial-card {
+  background: var(--midnight-card);
+  border-color: #486178;
+  box-shadow: none;
+}
+.reader-reactions .testimonial-card blockquote { color: var(--midnight-cream); }
+.reader-reactions .testimonial-card cite { color: #b9dcea; }
+#becoming-details .status-box {
+  background: var(--midnight-soft);
+  border-color: #40576c;
+  color: var(--midnight-cream);
+}
+#becoming-details .status-box p { color: var(--midnight-cream); }
+#becoming-details .status-box p:first-child { border-left-color: var(--brand-coral); }
+#becoming-details .status-box .btn { margin-top: .85rem; }
+@media (max-width: 700px) {
+  .reader-reactions { padding-top: 4.2rem; padding-bottom: 4.2rem; }
+}
