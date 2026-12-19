@@ -164,3 +164,45 @@ nav { background: #11263F; }
 @media (max-width: 700px) {
   .brand-graphic { width: 180px; }
 }
+
+
+/* Continuous, softly tinted page backgrounds. */
+:root {
+  --bg: #e4f1f6;
+  --surface: #fff4e8;
+  --soft: #d9ebf3;
+  --section-blue: #e2f0f6;
+  --border: #bdd8e4;
+}
+body { background: var(--section-blue); }
+#books, #about, #contact, .info-band, .chapter-shell {
+  background: var(--section-blue);
+  border-top: 0;
+  border-bottom: 0;
+}
+#books {
+  background: linear-gradient(180deg, #dceef5 0%, var(--section-blue) 38%, #e7f2f6 100%);
+}
+#about, .info-band, .chapter-shell {
+  background: linear-gradient(180deg, #e7f2f6, #dceef5 55%, var(--section-blue));
+}
+#contact { background: var(--section-blue); }
+.reader-reactions {
+  background: linear-gradient(180deg, var(--section-blue), #d8eaf3 45%, var(--section-blue));
+  border-top: 0;
+  border-bottom: 0;
+}
+.reader-reactions h2 { color: var(--brand-navy); }
+.reader-reactions .section-kicker { color: #73504b; }
+.hero, nav { border-bottom: 0; }
+.home-hero::after {
+  height: 76px;
+  background: linear-gradient(to bottom, transparent, rgba(220,238,245,.55) 55%, #dceef5);
+}
+.preorder-hero, .bookclub-hero, .wholesale-hero, .read-hero, .thank-you-hero {
+  background-image: linear-gradient(180deg, rgba(228,241,246,.85), rgba(228,241,246,.97)), url('/barn-hero.JPG');
+}
+.hero:not(.home-hero)::after {
+  background: linear-gradient(to bottom, transparent, var(--section-blue));
+}
+footer { border-top: 0; }
