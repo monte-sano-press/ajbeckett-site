@@ -118,7 +118,7 @@ nav {
   color: var(--cream);
 }
 .home-hero h1 { color: var(--cream); text-shadow: 0 2px 16px rgba(0,0,0,.22); }
-.home-hero::after { background: linear-gradient(to bottom, rgba(185,220,235,0), var(--bg)); }
+.home-hero::after { height: 36px; background: linear-gradient(to bottom, transparent, var(--cream)); }
 #books { background: var(--cream); }
 .book-card, .testimonial-card, .info-card, .about-card, .contact-card,
 .info-box, .playlist-callout, .support-box, .promo-panel, .wrapping-panel,
