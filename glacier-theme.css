@@ -210,7 +210,7 @@ footer { border-top: 0; }
 /* Soft midnight for selected features, with light sections between. */
 :root { --midnight-soft: #24384d; --midnight-card: #30475e; --midnight-cream: #fff4e8; }
 .reader-reactions {
-  background: linear-gradient(180deg, var(--section-blue) 0%, var(--midnight-soft) 8%, var(--midnight-soft) 92%, #e7f2f6 100%);
+  background: linear-gradient(180deg, var(--section-blue) 0, var(--midnight-soft) 24px, var(--midnight-soft) calc(100% - 24px), #e7f2f6 100%);
   color: var(--midnight-cream);
   padding-top: 5.5rem;
   padding-bottom: 5.5rem;
