@@ -1,0 +1,92 @@
+/* A.J. Beckett: glacier blue, midnight navy, and coral */
+:root {
+  --brand-glacier: #A8DBF2;
+  --brand-navy: #132035;
+  --brand-coral: #F36A60;
+  --bg: #CCE8F5;
+  --surface: #E3F3FA;
+  --text: #132035;
+  --muted: #354B62;
+  --accent: #A43B35;
+  --accent-dark: #812E29;
+  --border: #91C8DF;
+  --soft: #B8DEEF;
+  --dark: #132035;
+}
+
+/* Keep the page, navigation, and panels in the same blue palette. */
+body { background-color: var(--bg); color: var(--text); }
+nav {
+  background: rgba(204, 232, 245, .97);
+  border-bottom-color: var(--border);
+}
+.brand-text, .nav-quick-links a, .nav-links a, .info-box h4,
+.reader-reactions h2, h1, h2, h3, h4 { color: var(--brand-navy); }
+.nav-toggle-line { background: var(--brand-navy); }
+.nav-links { background: var(--surface); border-color: var(--border); }
+.nav-links a:hover, .nav-quick-links a:hover { color: var(--accent-dark); }
+.nav-links a:hover { background: var(--soft); }
+.book-card, .testimonial-card, .info-card, .about-card, .contact-card,
+.info-box, .playlist-callout, .support-box, .promo-panel, .wrapping-panel,
+.chapter-card, .thank-you-card {
+  background-color: var(--surface);
+  border-color: var(--border);
+}
+.reader-reactions, .info-band, .chapter-shell, #about, #contact {
+  background-color: var(--soft);
+}
+.btn-primary {
+  background: var(--brand-coral);
+  border-color: var(--brand-coral);
+  color: var(--brand-navy);
+}
+.btn-primary:hover {
+  background: #FF8178;
+  border-color: #FF8178;
+  color: var(--brand-navy);
+}
+.btn-secondary, .btn-soft {
+  background: var(--surface);
+  border-color: #80B9D2;
+  color: var(--brand-navy);
+}
+.btn-secondary:hover, .btn-soft:hover { background: var(--brand-glacier); }
+.contact-form input, .contact-form textarea {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--brand-navy);
+}
+footer { background: var(--brand-navy); color: var(--bg); }
+footer .footer-copy { color: var(--bg); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Let the existing photograph emerge from the blue background. */
+.home-hero {
+  background-color: var(--bg);
+  background-image: linear-gradient(90deg, #CCE8F5 0%, #CCE8F5 34%,
+    rgba(204, 232, 245, .88) 46%, rgba(204, 232, 245, .18) 72%,
+    rgba(204, 232, 245, .06) 100%), url('/barn-hero.JPG');
+  background-size: cover;
+  background-position: center right;
+  color: var(--brand-navy);
+}
+.home-hero .hero-inner {
+  width: min(var(--max), calc(100% - 2rem));
+  max-width: var(--max);
+}
+.home-hero .hero-copy { max-width: 580px; margin: 0; text-align: left; }
+.home-hero h1 { color: var(--brand-navy); text-shadow: none; }
+.home-hero .hero-actions { justify-content: flex-start; }
+.home-hero::after {
+  background: linear-gradient(to bottom, rgba(204, 232, 245, 0), var(--bg));
+}
+@media (max-width: 800px) {
+  .home-hero {
+    background-image: linear-gradient(90deg, rgba(204, 232, 245, .96),
+      rgba(204, 232, 245, .78)), url('/barn-hero.JPG');
+    background-position: 65% center;
+  }
+}
