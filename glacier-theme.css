@@ -248,3 +248,38 @@ footer { border-top: 0; }
   border-color: #30475e;
   color: #fff4e8;
 }
+
+/* Order page surfaces match the homepage book cards. */
+.preorder-hero { border-bottom: 0; }
+.preorder-hero .cover-wrap,
+.preorder-hero .hero-blurb,
+.preorder-section .option-card,
+.preorder-section .standard-card,
+.preorder-section .kindle-card,
+.preorder-section .direct-first-note,
+.preorder-section .amazon-fallback,
+.s-band .s-card, .s-band .detail-box {
+  background: var(--midnight-cream);
+  border-color: #d8cbbd;
+}
+.preorder-section .harlow-card {
+  background: var(--midnight-cream);
+  border: 2px solid #ef897b;
+}
+.harlow-card .harlow-banner { background: var(--midnight-soft); color: #ff8c7e; }
+.harlow-card h3, .harlow-card .price { color: var(--brand-navy); }
+.harlow-card .edition-badge { background: var(--midnight-soft); color: #ff8c7e; }
+.preorder-reactions {
+  background: var(--midnight-soft);
+  border: 0;
+}
+.preorder-reactions h2, .preorder-reactions .section-kicker { color: var(--midnight-cream); }
+.preorder-reactions .section-kicker { color: #ff8c7e; }
+.preorder-testimonial-card {
+  background: var(--midnight-card);
+  border-color: #486178;
+  box-shadow: none;
+}
+.preorder-testimonial-card blockquote { color: var(--midnight-cream); }
+.preorder-testimonial-card cite { color: #b9dcea; }
+.s-band { background: var(--section-blue); border: 0; }
