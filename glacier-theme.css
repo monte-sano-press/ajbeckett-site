@@ -459,24 +459,24 @@ footer { border-top: 0; }
 @media (min-width: 701px) and (max-width: 900px) {
   .home-hero { background-position: center, 76% center; }
 }
-/* On phones, overlap the headline with the sky while keeping the couple visible. */
+/* On phones, place the headline immediately below the couple. */
 @media (max-width: 700px) {
   .home-hero { background: #132035; }
-  .home-hero .hero-inner { padding-bottom: 2.9rem; }
+  .home-hero .hero-inner { padding-top: 0; padding-bottom: 2.9rem; }
   .home-hero .hero-copy { display: flex; flex-direction: column; }
-  .home-hero h1 { position: relative; z-index: 1; }
   .home-hero .hero-copy::before {
     content: "";
     display: block;
-    order: 1;
+    order: 0;
     height: 58vw;
-    margin: -2.8rem calc(50% - 50vw) 0;
-    background-image: linear-gradient(to bottom, #132035, transparent 30%,
-      transparent 75%, #132035), url('/sunset-hero.webp');
+    margin: 0 calc(50% - 50vw);
+    background-image: linear-gradient(to bottom, transparent 84%, #132035 100%),
+      url('/sunset-hero.webp');
     background-size: cover;
     background-position: center, center 43%;
     background-repeat: no-repeat;
   }
-  .home-hero .hero-actions { order: 2; margin-top: 1rem; }
+  .home-hero h1 { order: 1; margin: .75rem 0 0; }
+  .home-hero .hero-actions { order: 2; margin-top: 1.2rem; }
   .home-hero::after { height: 32px; }
 }
