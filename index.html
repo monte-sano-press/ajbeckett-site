@@ -1121,6 +1121,31 @@ footer .container{
 }
 
   
+
+#becoming-details .playlist-with-art{
+  display:grid;
+  grid-template-columns:minmax(0,240px) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(1rem,3vw,2rem);
+}
+#becoming-details .playlist-scene{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:14px;
+  mix-blend-mode:multiply;
+}
+#becoming-details .playlist-copy{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:1rem;
+}
+@media(max-width:600px){
+  #becoming-details .playlist-with-art{grid-template-columns:1fr}
+  #becoming-details .playlist-scene{max-width:300px;margin:0 auto}
+  #becoming-details .playlist-copy .btn{width:100%;justify-content:center}
+}
 </style>
 <link rel="stylesheet" href="/glacier-theme.css?v=stacked-stickers">
 </head>
@@ -1401,19 +1426,20 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
   <section id="becoming-details" class="info-band">
     <div class="container">
       <div class="info-card">
-        <div class="playlist-callout">
-          <p>
-            For the full Harlow 1996 mood, listen to the official <em>Becoming</em> playlist.
-          </p>
-
-          <a href="https://open.spotify.com/playlist/03P1mil9mD2tb0NPvKwnNP"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="btn btn-soft playlist-btn"
-             onclick="gtag('event','click_becoming_spotify_playlist_about');">
-            <img src="spotify-icon.png" alt="" class="spotify-icon">
-            Listen on Spotify
-          </a>
+        <div class="playlist-callout playlist-with-art">
+          <img class="playlist-scene" src="/assets/characters/shelby-tanner-cd.webp"
+               alt="Shelby and Tanner share wired headphones connected to a portable CD player."
+               loading="lazy" decoding="async">
+          <div class="playlist-copy">
+            <p>For the full Harlow 1996 mood, listen to the official <em>Becoming</em> playlist.</p>
+            <a href="https://open.spotify.com/playlist/03P1mil9mD2tb0NPvKwnNP"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn-soft playlist-btn"
+               onclick="gtag('event','click_becoming_spotify_playlist_about');">
+              <img src="spotify-icon.png" alt="" class="spotify-icon">
+              Listen on Spotify
+            </a>
+          </div>
         </div>
 
         <div class="info-grid">
