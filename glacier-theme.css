@@ -433,3 +433,18 @@ footer { border-top: 0; }
 @media (max-width: 700px) {
   .brand-graphic { width: 180px; }
 }
+
+/* Full-width homepage photograph preview */
+.home-hero {
+  background-color: #132035;
+  background-image: linear-gradient(90deg, rgba(19,32,53,.79) 0%, rgba(19,32,53,.68) 35%, rgba(19,32,53,.20) 72%, rgba(19,32,53,.12) 100%), url('/sunset-fullwidth-test.webp');
+  background-size: cover;
+  background-position: center, center 48%;
+  background-repeat: no-repeat;
+}
+@media (max-width: 900px) {
+  .home-hero {
+    background-image: linear-gradient(90deg, rgba(19,32,53,.78), rgba(19,32,53,.58)), url('/sunset-fullwidth-test.webp');
+    background-position: center, 65% center;
+  }
+}
