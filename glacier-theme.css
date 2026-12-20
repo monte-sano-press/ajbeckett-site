@@ -448,3 +448,28 @@ footer { border-top: 0; }
     background-position: center, 65% center;
   }
 }
+
+/* Ease the photograph into the first section. */
+.home-hero::after {
+  height: 100px;
+  background: linear-gradient(to bottom, transparent 0%,
+    rgba(220,238,245,.04) 24%, rgba(220,238,245,.20) 48%,
+    rgba(220,238,245,.58) 76%, #dceef5 100%);
+}
+@media (min-width: 701px) and (max-width: 900px) {
+  .home-hero { background-position: center, 76% center; }
+}
+@media (max-width: 700px) {
+  .home-hero {
+    background-color: #132035;
+    background-image: linear-gradient(to bottom, #132035 0%,
+      #132035 calc(100% - 100vw * .6665),
+      rgba(19,32,53,.20) calc(100% - 100vw * .49),
+      rgba(19,32,53,.08) 100%), url('/sunset-hero.webp');
+    background-size: cover, 100% auto;
+    background-position: center, center bottom;
+    background-repeat: no-repeat;
+  }
+  .home-hero .hero-inner { padding-bottom: calc(100vw * .6665 + 1rem); }
+  .home-hero::after { height: 32px; }
+}
