@@ -459,17 +459,17 @@ footer { border-top: 0; }
 @media (min-width: 701px) and (max-width: 900px) {
   .home-hero { background-position: center, 76% center; }
 }
+/* Keep the headline over the full-width photograph on phones. */
 @media (max-width: 700px) {
   .home-hero {
     background-color: #132035;
-    background-image: linear-gradient(to bottom, #132035 0%,
-      #132035 calc(100% - 100vw * .6665),
-      rgba(19,32,53,.20) calc(100% - 100vw * .49),
-      rgba(19,32,53,.08) 100%), url('/sunset-hero.webp');
-    background-size: cover, 100% auto;
-    background-position: center, center bottom;
+    background-image: linear-gradient(90deg, rgba(19,32,53,.78) 0%,
+      rgba(19,32,53,.58) 48%, rgba(19,32,53,.25) 100%), url('/sunset-hero.webp');
+    background-size: cover;
+    background-position: center, 78% 48%;
     background-repeat: no-repeat;
   }
-  .home-hero .hero-inner { padding-bottom: calc(100vw * .6665 + 1rem); }
+  .home-hero h1 { text-shadow: 0 2px 12px rgba(0,0,0,.55); }
+  .home-hero .hero-inner { padding-bottom: 2.9rem; }
   .home-hero::after { height: 32px; }
 }
