@@ -235,3 +235,16 @@ footer { border-top: 0; }
 @media (max-width: 700px) {
   .reader-reactions { padding-top: 4.2rem; padding-bottom: 4.2rem; }
 }
+
+/* Secondary actions across the site. */
+.btn-secondary, .btn-soft {
+  background: #24384d;
+  border-color: #24384d;
+  color: #ff8c7e;
+}
+.btn-secondary:hover, .btn-soft:hover,
+.btn-secondary:focus-visible, .btn-soft:focus-visible {
+  background: #30475e;
+  border-color: #30475e;
+  color: #fff4e8;
+}
