@@ -524,3 +524,14 @@ body:has(.preorder-hero), body:has(.wholesale-hero) {
 .wholesale-section .bundle-card, .wholesale-section .info-card {
   background: #fff8ef;
 }
+
+/* Gradual transitions between the warm paper sections. */
+.preorder-section#read-chapter-one,
+.wholesale-section#wholesale-story,
+.wholesale-section#wholesale-bundles {
+  background: linear-gradient(to bottom, #f7efe5 0, #f0e4d6 110px);
+}
+.wholesale-section#bookstore-value,
+.wholesale-section#wholesale-contact {
+  background: linear-gradient(to bottom, #f0e4d6 0, #f7efe5 110px);
+}
