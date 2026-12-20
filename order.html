@@ -1242,38 +1242,23 @@ footer .container{
 }
 
 
-/* Character guide */
-.order-character-guide{
-  max-width:700px;
-  margin:0 auto 2.5rem;
-  display:grid;
-  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+/* Characters beside the format headings */
+.format-heading-shelby,.format-heading-tanner{
+  display:flex;
   align-items:center;
-  justify-items:center;
-  gap:.5rem;
-  padding:.75rem 1.25rem;
-  border:1px solid #d8c8b7;
-  border-radius:24px;
-  background:#f8eee2;
-  overflow:hidden;
+  justify-content:center;
+  gap:clamp(.5rem,1.5vw,1.25rem);
+  min-height:150px;
+  margin-bottom:.25rem;
 }
-.guide-art{
-  width:100%;
-  max-width:150px;
-  height:225px;
+.format-character-art{
+  width:clamp(65px,9vw,105px);
+  height:150px;
+  flex:0 0 auto;
   object-fit:contain;
   mix-blend-mode:multiply;
 }
-.guide-action{text-align:center;transform:translateY(-15px)}
-.guide-kicker{
-  margin:0 0 .5rem;
-  color:#354b62;
-  font-size:.8rem;
-  font-weight:600;
-  letter-spacing:.09em;
-  text-transform:uppercase;
-}
-.guide-action .btn{white-space:nowrap}
+.format-heading-copy{flex:1;min-width:0}
 #order-choices{scroll-margin-top:105px}
 .order-collectible{padding:2rem 0 0}
 .order-collectible-inner{
@@ -1292,13 +1277,9 @@ footer .container{
 .order-collectible-inner h2{margin:0 0 .6rem}
 .order-collectible-inner p{margin:0 0 .8rem}
 @media(max-width:700px){
-  .order-character-guide{padding:.5rem;gap:0;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
-  .guide-art{height:145px}
-  .guide-action{transform:translateY(-7px)}
-  .guide-kicker{font-size:.65rem;letter-spacing:.05em}
-  .guide-action .btn{font-size:.68rem;letter-spacing:.05em;padding:.65rem .7rem;min-width:0}
+  .format-heading-shelby,.format-heading-tanner{min-height:115px}
+  .format-character-art{height:115px;width:68px}
   .order-collectible-inner{grid-template-columns:1fr;padding:1rem}
-  .order-collectible-inner .btn{width:100%;justify-content:center}
 }
 </style>
 <link rel="stylesheet" href="/glacier-theme.css?v=stacked-stickers">
@@ -1470,21 +1451,15 @@ footer .container{
       </div>
 
 
-      <aside class="order-character-guide" aria-label="Choose a Becoming edition">
-        <img class="guide-art guide-shelby" src="assets/characters/shelby-point.webp" alt="Shelby pointing toward the edition selector" loading="lazy" decoding="async">
-        <div class="guide-action">
-          <p class="guide-kicker">Shelby &amp; Tanner</p>
-          <a class="btn btn-primary" href="#order-choices">Choose an Edition <span aria-hidden="true">↓</span></a>
-        </div>
-        <img class="guide-art guide-tanner" src="assets/characters/tanner-point.webp" alt="Tanner pointing toward the edition selector" loading="lazy" decoding="async">
-      </aside>
-
       <div class="physical-grid" id="order-choices">
 
         <div class="format-group">
-          <div class="format-heading">
-            <h3>Paperback</h3>
-            <p>Choose the Harlow Edition or a Standard Edition paperback.</p>
+          <div class="format-heading format-heading-shelby">
+            <img class="format-character-art" src="assets/characters/shelby-point.webp" alt="" loading="lazy" decoding="async">
+            <div class="format-heading-copy">
+              <h3>Paperback</h3>
+              <p>Choose the Harlow Edition or a Standard Edition paperback.</p>
+            </div>
           </div>
 
           <article class="option-card harlow-card best-value harlow-paperback-option">
@@ -1557,9 +1532,12 @@ footer .container{
         </div>
 
         <div class="format-group">
-          <div class="format-heading">
-            <h3>Hardcover</h3>
-            <p>Choose the Harlow Edition or a Standard Edition hardcover.</p>
+          <div class="format-heading format-heading-tanner">
+            <div class="format-heading-copy">
+              <h3>Hardcover</h3>
+              <p>Choose the Harlow Edition or a Standard Edition hardcover.</p>
+            </div>
+            <img class="format-character-art" src="assets/characters/tanner-point.webp" alt="" loading="lazy" decoding="async">
           </div>
 
           <article class="option-card harlow-card premium-edition harlow-hardcover-option">
@@ -1688,7 +1666,7 @@ footer .container{
           <h2 id="collectible-title">Harlow Character Cards</h2>
           <p>Collect a double-sided Harlow character card.</p>
           <p><strong>$3 per card</strong></p>
-          <a class="btn btn-soft" href="/#contact">Ask About Character Cards</a>
+          <p>Available as an add-on at checkout with your book purchase.</p>
         </div>
       </div>
     </div>
