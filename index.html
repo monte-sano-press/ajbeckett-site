@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>A.J. Beckett | Becoming & The Harlow Series</title>
 <link rel="canonical" href="https://www.ajbeckettwrites.com/">
@@ -1120,6 +1121,50 @@ footer .container{
 }
 
   
+
+/* Character art */
+.character-showcase{
+  background:#dcecf2;
+  color:#132035;
+  padding:clamp(3rem,6vw,5rem) 0;
+}
+.character-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(1rem,3vw,2.5rem);
+  max-width:850px;
+  margin:0 auto;
+}
+.character-card{
+  overflow:hidden;
+  border:1px solid #d8c8b7;
+  border-radius:24px;
+  background:#f8eee2;
+  box-shadow:0 12px 28px rgba(19,32,53,.08);
+}
+.character-art{
+  background:#fafafa;
+  display:flex;
+  justify-content:center;
+}
+.character-art img{
+  width:100%;
+  height:clamp(260px,32vw,420px);
+  object-fit:contain;
+  object-position:center bottom;
+}
+.character-copy{padding:1.3rem 1.5rem 1.6rem}
+.character-copy h3{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.5rem,3vw,2rem);
+  line-height:1.2;
+  margin:0 0 .5rem;
+}
+.character-copy p{margin:0;line-height:1.6}
+@media(max-width:560px){
+  .character-grid{grid-template-columns:1fr;max-width:380px}
+  .character-art img{height:310px}
+}
 </style>
 <link rel="stylesheet" href="/glacier-theme.css?v=stacked-stickers">
 </head>
@@ -1433,6 +1478,25 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
     </div>
   </section>
   
+  <section id="characters" class="character-showcase" aria-labelledby="characters-title">
+  <div class="container">
+    <div class="section-heading">
+      <h2 id="characters-title">Meet Shelby &amp; Tanner</h2>
+      <p>From <em>Becoming</em>, book one in the Harlow Series.</p>
+    </div>
+    <div class="character-grid">
+      <article class="character-card">
+        <div class="character-art"><img src="assets/characters/shelby.png" alt="Illustration of Shelby Marsh" loading="lazy" decoding="async"></div>
+        <div class="character-copy"><h3>Shelby Marsh</h3><p>College gives Shelby her first real chance to decide who she wants to become.</p></div>
+      </article>
+      <article class="character-card">
+        <div class="character-art"><img src="assets/characters/tanner.jpeg" alt="Illustration of Tanner Cole" loading="lazy" decoding="async"></div>
+        <div class="character-copy"><h3>Tanner Cole</h3><p>A pre-law student and swim team captain, Tanner has built his life around discipline and certainty.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
   <section id="contact">
     <div class="container">
 
