@@ -476,7 +476,7 @@ footer { border-top: 0; }
     background-position: center, center 43%;
     background-repeat: no-repeat;
   }
-  .home-hero h1 { order: 1; margin: .75rem 0 0; }
+  .home-hero h1 { order: 1; position: relative; z-index: 1; margin: -3.25rem 0 0; }
   .home-hero .hero-actions { order: 2; margin-top: 1.2rem; }
   .home-hero::after { height: 32px; }
 }
