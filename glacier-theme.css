@@ -480,3 +480,15 @@ footer { border-top: 0; }
   .home-hero .hero-actions { order: 2; margin-top: 1.2rem; }
   .home-hero::after { height: 32px; }
 }
+
+/* Desktop transition: keep the light gradient off the photograph. */
+@media (min-width: 901px) {
+  .home-hero::after {
+    height: 24px;
+    background: linear-gradient(to bottom, transparent, #24384d);
+  }
+  #books {
+    background: linear-gradient(to bottom, #24384d 0,
+      #dceef5 48px, var(--section-blue) 38%, #e7f2f6 100%);
+  }
+}
