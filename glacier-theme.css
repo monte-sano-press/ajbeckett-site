@@ -500,3 +500,27 @@ footer { border-top: 0; }
     linear-gradient(115deg, #e4f0f4 0%, #dceef5 62%, #e7f2f6 100%);
   border-bottom: 0;
 }
+
+/* Warm paper backgrounds for Order and Wholesale. */
+body:has(.preorder-hero), body:has(.wholesale-hero) {
+  background: #f7efe5;
+}
+.preorder-hero, .wholesale-hero {
+  background: radial-gradient(ellipse at 18% 46%, #f1dfcc 0%,
+    rgba(241,223,204,.4) 32%, transparent 64%),
+    linear-gradient(115deg, #f7eadb, #fbf4ea 70%, #f2eee6);
+}
+.preorder-section, .wholesale-section {
+  background: #f7efe5;
+  border-top: 0;
+  border-bottom: 0;
+}
+.preorder-section#read-chapter-one,
+.wholesale-section.soft-band, #wholesale-bundles {
+  background: #f0e4d6;
+}
+.preorder-section .option-card, .preorder-section .standard-card,
+.preorder-section .kindle-card, .wholesale-section .edition-card,
+.wholesale-section .bundle-card, .wholesale-section .info-card {
+  background: #fff8ef;
+}
