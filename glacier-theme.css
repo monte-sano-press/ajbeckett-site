@@ -335,3 +335,13 @@ footer { border-top: 0; }
 }
 .details-band, .soft-band { background: var(--section-blue); border: 0; }
 .nav-links a[aria-current="page"] { color: #ff8c7e; }
+
+.bookclub-section .shipping-rate-note { background: var(--midnight-cream); border-color: #d8cbbd; }
+.code-example { background: var(--midnight-soft); color: #ff8c7e; }
+.bookclub-reactions { background: var(--midnight-soft); border: 0; }
+.bookclub-reactions h2 { color: var(--midnight-cream); }
+.bookclub-reactions .section-kicker { color: #ff8c7e; }
+.bookclub-reactions .bookclub-testimonial-card { background: var(--midnight-card); border-color: #486178; box-shadow: none; }
+.bookclub-reactions .bookclub-testimonial-card blockquote { color: var(--midnight-cream); }
+.bookclub-reactions .bookclub-testimonial-card cite { color: #b9dcea; }
+.wholesale-section .margin-table th { background: #f3e4d5; }
