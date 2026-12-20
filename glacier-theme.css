@@ -551,11 +551,11 @@ body:has(.bookclub-hero), body:has(.read-hero), body:has(.thank-you-hero) {
   border-top: 0;
   border-bottom: 0;
 }
-.bookclub-section#about-becoming, .bookclub-section#how-it-works,
+.bookclub-section#about-becoming, .bookclub-section#organizers,
 .bookclub-section#bookclub-cta {
   background: linear-gradient(to bottom, #f7efe5 0, #f0e4d6 110px);
 }
-.bookclub-section#club-experience, .bookclub-section#organizers {
+.bookclub-section#club-experience, .bookclub-section#how-it-works {
   background: linear-gradient(to bottom, #f0e4d6 0, #f7efe5 110px);
 }
 body:has(.preorder-hero) .s-band {
