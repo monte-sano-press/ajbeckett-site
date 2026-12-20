@@ -306,3 +306,32 @@ footer { border-top: 0; }
   }
   .home-hero .hero-copy { max-width: 660px; }
 }
+
+/* Consistent cream cards on the connected pages. */
+.bookclub-hero .hero-blurb,
+.bookclub-section .option-card, .bookclub-section .order-method-card,
+.bookclub-section .details-card, .bookclub-section .detail-box,
+.bookclub-section .blurb-card, .bookclub-section .reader-note-card,
+.bookclub-section .benefit-card, .bookclub-section .process-card,
+.bookclub-section .shipping-note, .bookclub-section .cta-card,
+.bookclub-testimonial-card,
+.wholesale-section .info-card, .wholesale-section .detail-box,
+.wholesale-section .edition-card, .wholesale-section .bundle-card,
+.wholesale-section .proof-callout, .wholesale-section .note-box,
+.featured-bundle-edition, .support-box, .thank-you-card,
+.read-hero .cover-wrap, .chapter-card {
+  background: var(--midnight-cream);
+  border-color: #d8cbbd;
+}
+.bookclub-section .edition-card.featured,
+.wholesale-section .edition-card.featured, .featured-bundle-edition {
+  background: var(--midnight-cream);
+  border-color: #ef897b;
+}
+.bookclub-section .edition-card.featured::before, .club-badge {
+  background: var(--midnight-soft);
+  border-color: var(--midnight-soft);
+  color: #ff8c7e;
+}
+.details-band, .soft-band { background: var(--section-blue); border: 0; }
+.nav-links a[aria-current="page"] { color: #ff8c7e; }
