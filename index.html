@@ -1121,90 +1121,6 @@ footer .container{
 }
 
   
-
-/* Character art */
-.character-showcase{
-  background:#dcecf2;
-  color:#132035;
-  padding:clamp(3rem,6vw,5rem) 0;
-}
-.character-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:clamp(1rem,3vw,2.5rem);
-  max-width:850px;
-  margin:0 auto;
-}
-.character-card{
-  overflow:hidden;
-  border:1px solid #d8c8b7;
-  border-radius:24px;
-  background:#f8eee2;
-  box-shadow:0 12px 28px rgba(19,32,53,.08);
-}
-.character-art{
-  background:#fafafa;
-  display:flex;
-  justify-content:center;
-}
-.character-art img{
-  width:100%;
-  height:clamp(260px,32vw,420px);
-  object-fit:contain;
-  object-position:center bottom;
-}
-.character-copy{padding:1.3rem 1.5rem 1.6rem}
-.character-copy h3{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(1.5rem,3vw,2rem);
-  line-height:1.2;
-  margin:0 0 .5rem;
-}
-.character-copy p{margin:0;line-height:1.6}
-@media(max-width:560px){
-  .character-grid{grid-template-columns:1fr;max-width:380px}
-  .character-art img{height:310px}
-}
-
-.collectible-card{
-  max-width:850px;
-  margin:clamp(2rem,4vw,3rem) auto 0;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:clamp(1.25rem,3vw,2.25rem);
-  padding:clamp(1rem,2.5vw,1.75rem);
-  border:1px solid #d8c8b7;
-  border-radius:24px;
-  background:#f8eee2;
-  box-shadow:0 12px 28px rgba(19,32,53,.08);
-  scroll-margin-top:110px;
-}
-.collectible-card > img{
-  width:100%;
-  height:auto;
-  border-radius:16px;
-}
-.collectible-copy h3{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(1.6rem,3vw,2.15rem);
-  line-height:1.2;
-  margin:0 0 .75rem;
-}
-.collectible-copy p{margin:0 0 1rem}
-.collectible-copy .collectible-label{
-  font-size:.78rem;
-  font-weight:600;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  color:#354b62;
-  margin-bottom:.5rem;
-}
-.collectible-copy .collectible-price{font-weight:600;font-size:1.3rem}
-@media(max-width:700px){
-  .collectible-card{grid-template-columns:1fr;max-width:480px}
-  .collectible-copy .btn{width:100%;justify-content:center;text-align:center}
-}
 </style>
 <link rel="stylesheet" href="/glacier-theme.css?v=stacked-stickers">
 </head>
@@ -1518,38 +1434,6 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
     </div>
   </section>
   
-  <section id="characters" class="character-showcase" aria-labelledby="characters-title">
-  <div class="container">
-    <div class="section-heading">
-      <h2 id="characters-title">Meet Shelby &amp; Tanner</h2>
-      <p>From <em>Becoming</em>, book one in the Harlow Series.</p>
-    </div>
-    <div class="character-grid">
-      <article class="character-card">
-        <div class="character-art"><img src="assets/characters/shelby.png" alt="Illustration of Shelby Marsh" loading="lazy" decoding="async"></div>
-        <div class="character-copy"><h3>Shelby Marsh</h3><p>College gives Shelby her first real chance to decide who she wants to become.</p></div>
-      </article>
-      <article class="character-card">
-        <div class="character-art"><img src="assets/characters/tanner.jpeg" alt="Illustration of Tanner Cole" loading="lazy" decoding="async"></div>
-        <div class="character-copy"><h3>Tanner Cole</h3><p>A pre-law student and swim team captain, Tanner has built his life around discipline and certainty.</p></div>
-      </article>
-    </div>
-  </div>
-
-    <div id="character-cards" class="collectible-card">
-      <img src="assets/characters/harlow-character-cards.png"
-           alt="Harlow character card mockup featuring Shelby Marsh and Tanner Cole"
-           loading="lazy" decoding="async">
-      <div class="collectible-copy">
-        <p class="collectible-label">Harlow collectibles</p>
-        <h3>Harlow Character Cards</h3>
-        <p>Get to know a Harlow character with a collectible, double-sided character card.</p>
-        <p class="collectible-price">$3 per card</p>
-        <a class="btn btn-primary" href="#contact" id="request-character-card">Request a Character Card</a>
-      </div>
-    </div>
-</section>
-
   <section id="contact">
     <div class="container">
 
@@ -1697,22 +1581,6 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
 
 
 
-
-<script>
-(function(){
-  const request = document.getElementById('request-character-card');
-  const form = document.querySelector('.contact-form');
-  if (!request || !form) return;
-  request.addEventListener('click', function(){
-    const interest = form.querySelector('[name="interest"]');
-    const message = form.querySelector('[name="message"]');
-    if (interest) interest.value = 'Harlow character cards';
-    if (message && !message.value.trim()) {
-      message.value = 'I would like to request a Harlow character card ($3).';
-    }
-  });
-})();
-</script>
 </body>
 </html>
 
