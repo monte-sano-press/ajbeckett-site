@@ -535,3 +535,38 @@ body:has(.preorder-hero), body:has(.wholesale-hero) {
 .wholesale-section#wholesale-contact {
   background: linear-gradient(to bottom, #f0e4d6 0, #f7efe5 110px);
 }
+
+/* Warm paper palette for the remaining connected pages. */
+body:has(.bookclub-hero), body:has(.read-hero), body:has(.thank-you-hero) {
+  background: #f7efe5;
+}
+.bookclub-hero, .read-hero, .thank-you-hero {
+  background: radial-gradient(ellipse at 18% 46%, #f1dfcc 0%,
+    rgba(241,223,204,.4) 32%, transparent 64%),
+    linear-gradient(115deg, #f7eadb, #fbf4ea 70%, #f2eee6);
+  border-bottom: 0;
+}
+.bookclub-section, .chapter-shell {
+  background: #f7efe5;
+  border-top: 0;
+  border-bottom: 0;
+}
+.bookclub-section#about-becoming, .bookclub-section#how-it-works,
+.bookclub-section#bookclub-cta {
+  background: linear-gradient(to bottom, #f7efe5 0, #f0e4d6 110px);
+}
+.bookclub-section#club-experience, .bookclub-section#organizers {
+  background: linear-gradient(to bottom, #f0e4d6 0, #f7efe5 110px);
+}
+body:has(.preorder-hero) .s-band {
+  background: linear-gradient(to bottom, #f0e4d6 0, #f7efe5 110px);
+  border: 0;
+}
+.bookclub-section .option-card, .bookclub-section .details-card,
+.bookclub-section .detail-box, .bookclub-section .blurb-card,
+.bookclub-section .reader-note-card, .bookclub-section .benefit-card,
+.bookclub-section .process-card, .bookclub-section .cta-card,
+.read-hero .cover-wrap, .chapter-card, .thank-you-card {
+  background: #fff8ef;
+  border-color: #d8cbbd;
+}
