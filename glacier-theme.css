@@ -570,3 +570,9 @@ body:has(.preorder-hero) .s-band {
   background: #fff8ef;
   border-color: #d8cbbd;
 }
+
+/* Stack the homepage book information at full card width. */
+#becoming-details .info-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+#becoming-details .info-grid > .info-box { width: 100%; }
