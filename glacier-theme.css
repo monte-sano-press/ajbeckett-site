@@ -459,17 +459,24 @@ footer { border-top: 0; }
 @media (min-width: 701px) and (max-width: 900px) {
   .home-hero { background-position: center, 76% center; }
 }
-/* Keep the headline over the full-width photograph on phones. */
+/* On phones, overlap the headline with the sky while keeping the couple visible. */
 @media (max-width: 700px) {
-  .home-hero {
-    background-color: #132035;
-    background-image: linear-gradient(90deg, rgba(19,32,53,.78) 0%,
-      rgba(19,32,53,.58) 48%, rgba(19,32,53,.25) 100%), url('/sunset-hero.webp');
+  .home-hero { background: #132035; }
+  .home-hero .hero-inner { padding-bottom: 2.9rem; }
+  .home-hero .hero-copy { display: flex; flex-direction: column; }
+  .home-hero h1 { position: relative; z-index: 1; }
+  .home-hero .hero-copy::before {
+    content: "";
+    display: block;
+    order: 1;
+    height: 58vw;
+    margin: -2.8rem calc(50% - 50vw) 0;
+    background-image: linear-gradient(to bottom, #132035, transparent 30%,
+      transparent 75%, #132035), url('/sunset-hero.webp');
     background-size: cover;
-    background-position: center, 78% 48%;
+    background-position: center, center 43%;
     background-repeat: no-repeat;
   }
-  .home-hero h1 { text-shadow: 0 2px 12px rgba(0,0,0,.55); }
-  .home-hero .hero-inner { padding-bottom: 2.9rem; }
+  .home-hero .hero-actions { order: 2; margin-top: 1rem; }
   .home-hero::after { height: 32px; }
 }
