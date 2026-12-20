@@ -492,3 +492,11 @@ footer { border-top: 0; }
       #dceef5 48px, var(--section-blue) 38%, #e7f2f6 100%);
   }
 }
+
+/* Order and Wholesale: warm light around the cover, glacier blue at the edges. */
+.preorder-hero, .wholesale-hero {
+  background: radial-gradient(ellipse at 18% 46%, #f8eadb 0%,
+    rgba(248,234,219,.65) 26%, transparent 60%),
+    linear-gradient(115deg, #e4f0f4 0%, #dceef5 62%, #e7f2f6 100%);
+  border-bottom: 0;
+}
