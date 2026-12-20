@@ -1242,35 +1242,29 @@ footer .container{
 }
 
 
+/* Keep the edition badge below the banner at every screen size. */
+.option-card.harlow-card{padding-top:4.65rem}
+
 /* Characters beside the format headings */
 .format-heading-shelby,.format-heading-tanner{
   display:flex;
   align-items:center;
   justify-content:center;
   gap:clamp(.5rem,1.5vw,1.25rem);
-  height:225px;
+  min-height:150px;
   margin-bottom:.25rem;
 }
-.format-character-slot{
-  position:relative;
-  display:block;
-  width:clamp(147px,20.25vw,237px);
-  height:100%;
-  flex:0 0 auto;
-}
 .format-character-art{
-  position:absolute;
-  bottom:0;
-  width:100%;
-  height:337.5px;
+  width:clamp(98px,13.5vw,158px);
+  height:225px;
+  flex:0 0 auto;
   object-fit:contain;
-  object-position:center bottom;
   mix-blend-mode:multiply;
-  pointer-events:none;
 }
 .format-heading-copy{flex:1;min-width:0}
 #order-choices{scroll-margin-top:105px}
 #order-options .direct-first-note{
+  border-radius:18px;
   background:#24384d;
   border-left-color:#f36a60;
 }
@@ -1293,9 +1287,8 @@ footer .container{
 .order-collectible-inner h2{margin:0 0 .6rem}
 .order-collectible-inner p{margin:0 0 .8rem}
 @media(max-width:700px){
-  .format-heading-shelby,.format-heading-tanner{height:173px}
-  .format-character-slot{width:153px}
-  .format-character-art{height:260px}
+  .format-heading-shelby,.format-heading-tanner{min-height:173px}
+  .format-character-art{height:173px;width:102px}
   .order-collectible-inner{grid-template-columns:1fr;padding:1rem}
 }
 </style>
@@ -1472,7 +1465,7 @@ footer .container{
 
         <div class="format-group">
           <div class="format-heading format-heading-shelby">
-            <span class="format-character-slot" aria-hidden="true"><img class="format-character-art" src="assets/characters/shelby-point.webp" alt="" loading="lazy" decoding="async"></span>
+            <img class="format-character-art" src="assets/characters/shelby-point.webp" alt="" loading="lazy" decoding="async">
             <div class="format-heading-copy">
               <h3>Paperback</h3>
               <p>Choose the Harlow Edition or a Standard Edition paperback.</p>
@@ -1554,7 +1547,7 @@ footer .container{
               <h3>Hardcover</h3>
               <p>Choose the Harlow Edition or a Standard Edition hardcover.</p>
             </div>
-            <span class="format-character-slot" aria-hidden="true"><img class="format-character-art" src="assets/characters/tanner-point.webp" alt="" loading="lazy" decoding="async"></span>
+            <img class="format-character-art" src="assets/characters/tanner-point.webp" alt="" loading="lazy" decoding="async">
           </div>
 
           <article class="option-card harlow-card premium-edition harlow-hardcover-option">
