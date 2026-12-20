@@ -420,3 +420,16 @@ footer { border-top: 0; }
 }
 #wholesale-contact .info-card { text-align: center; }
 #wholesale-contact .contact-actions { justify-content: center; }
+
+/* Transparent vector wordmark, cropped to the artwork. */
+.brand-graphic { width: 248px; aspect-ratio: 2252 / 610; overflow: visible; }
+.brand-graphic img {
+  position: static;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  display: block;
+}
+@media (max-width: 700px) {
+  .brand-graphic { width: 180px; }
+}
