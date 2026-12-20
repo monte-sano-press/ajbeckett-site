@@ -97,15 +97,15 @@
   
 <style>
 :root{
-  --bg:#cce8f5;
-  --surface:#e3f3fa;
-  --text:#132035;
-  --muted:#354b62;
-  --accent:#a43b35;
-  --accent-dark:#812e29;
-  --border:#91c8df;
-  --soft:#b8deef;
-  --dark:#132035;
+  --bg:#fbfaf8;
+  --surface:#ffffff;
+  --text:#1d1b1a;
+  --muted:#6c6662;
+  --accent:#6b2f2a;
+  --accent-dark:#51211d;
+  --border:#e8e1db;
+  --soft:#f3eeea;
+  --dark:#241f1d;
   --shadow:0 20px 50px rgba(0,0,0,.12);
   --max:1160px;
 }
@@ -137,7 +137,7 @@ nav{
   position:sticky;
   top:0;
   z-index:1000;
-  background:rgba(204, 232, 245,.94);
+  background:rgba(251,250,248,.94);
   backdrop-filter:blur(8px);
   border-bottom:1px solid var(--border);
 }
@@ -170,7 +170,7 @@ nav{
   font-family:'Playfair Display',serif;
   font-size:2.2rem;
   letter-spacing:.02em;
-  color:#132035;
+  color:#5a2622;
 }
 
 .nav-quick-links{
@@ -186,7 +186,7 @@ nav{
   letter-spacing:.18em;
   font-size:.92rem;
   font-weight:650;
-  color:#132035;
+  color:#5a2622;
 }
 
 .nav-quick-links a:hover{
@@ -229,7 +229,7 @@ nav{
   width:24px;
   height:2px;
   border-radius:999px;
-  background:#132035;
+  background:#5a2622;
   transition:transform .2s ease, opacity .2s ease;
 }
 
@@ -255,7 +255,7 @@ nav{
   align-items:stretch;
   gap:0;
   padding:.65rem 1rem 1rem;
-  background:rgba(204, 232, 245,.99);
+  background:rgba(251,250,248,.99);
   border:1px solid var(--border);
   border-top:0;
   border-radius:0 0 18px 18px;
@@ -275,12 +275,12 @@ nav{
   letter-spacing:.16em;
   font-size:.82rem;
   font-weight:650;
-  color:#132035;
+  color:#5a2622;
 }
 
 .nav-links a:hover{
   color:var(--accent);
-  background:#bde3f3;
+  background:#fbf7f4;
 }
 
 
@@ -297,7 +297,7 @@ nav{
 .nav-links .nav-business-link{
   margin-top:.35rem;
   padding-top:1.2rem;
-  border-top:2px solid #91c8df;
+  border-top:2px solid #d9c8bf;
   border-bottom:0;
 }
 
@@ -318,7 +318,7 @@ nav{
   position:absolute;
   inset:auto 0 0 0;
   height:120px;
-  background:linear-gradient(to bottom, rgba(204, 232, 245,0), var(--bg));
+  background:linear-gradient(to bottom, rgba(251,250,248,0), var(--bg));
 }
 
 .hero-inner{
@@ -376,25 +376,25 @@ h1{
 }
 
 .btn-secondary{
-  color:#132035;
-  border-color:#91c8df;
-  background:#b8deef;
+  color:#5a2622;
+  border-color:#e8d4cf;
+  background:#f3e2df;
 }
 
 .btn-secondary:hover{
-  background:#a8dbf2;
+  background:#ead3cf;
   color:var(--accent-dark);
   transform:translateY(-1px);
 }
 
 .btn-soft{
   color:var(--accent);
-  border-color:#80b9d2;
-  background:#b8deef;
+  border-color:#cfaeaa;
+  background:#f3e2df;
 }
 
 .btn-soft:hover{
-  background:#a8dbf2;
+  background:#ead3cf;
 }
 
 section{
@@ -508,7 +508,7 @@ section{
 
 .reader-reactions{
   padding:4.5rem 0;
-  background:#bde3f3;
+  background:#fbf7f4;
   border-top:1px solid var(--border);
   border-bottom:1px solid var(--border);
 }
@@ -520,13 +520,13 @@ section{
   text-transform:uppercase;
   letter-spacing:.18em;
   font-weight:750;
-  color:#365a73;
+  color:#8b7568;
 }
 
 .reader-reactions h2{
   text-align:center;
   font-size:clamp(2.1rem, 4vw, 3.1rem);
-  color:#132035;
+  color:#5a2622;
   margin:0 0 2.25rem;
 }
 
@@ -607,7 +607,7 @@ section{
   padding:1rem 1.15rem;
   border:1px solid var(--border);
   border-radius:18px;
-  background:#bde3f3;
+  background:#fbf7f4;
 }
 
 .playlist-callout p{
@@ -641,7 +641,7 @@ section{
 .info-box{
   border:1px solid var(--border);
   border-radius:18px;
-  background:#e3f3fa;
+  background:#fcfbf9;
   padding:1.25rem 1.35rem 1.35rem;
   box-shadow:0 8px 20px rgba(0,0,0,.035);
 }
@@ -653,7 +653,7 @@ section{
   text-transform:uppercase;
   letter-spacing:.12em;
   margin:0 0 .85rem;
-  color:#132035;
+  color:#5a2622;
 }
 
 .info-box p{
@@ -713,7 +713,7 @@ section{
 .contact-form input,
 .contact-form textarea{
   padding:1rem;
-  border:1px solid #91c8df;
+  border:1px solid #d7ccc4;
   border-radius:12px;
   font:inherit;
   background:#fff;
@@ -886,7 +886,7 @@ section{
 
 footer{
   background:var(--dark);
-  color:#b9dff0;
+  color:#c7b7ae;
   border-top:1px solid rgba(255,255,255,.08);
   padding:.25rem 0;
 }
@@ -907,7 +907,7 @@ footer .container{
 .footer-copy{
   margin:0;
   font-size:.95rem;
-  color:#cce8f5;
+  color:#f3e3cf;
   font-weight:550;
   letter-spacing:.02em;
   -webkit-font-smoothing: antialiased;
@@ -1121,15 +1121,14 @@ footer .container{
 
   
 </style>
-<link rel="stylesheet" href="/glacier-theme.css?v=stacked-stickers">
-<style>.legacy-footer-link{text-align:center;padding:0 1rem 1rem;font-size:.85rem}.legacy-footer-link a{color:#b9dcea;text-decoration:underline}</style>
 </head>
 <body>
 
 <nav class="site-nav">
   <div class="container nav-inner">
     <a class="brand" href="/">
-      <span class="brand-graphic"><img src="/aj-beckett-header.svg?v=1" alt="A.J. Beckett, Romance Author"></span>
+      <img src="aj_seal.png" alt="A.J. Beckett seal" class="brand-seal">
+      <span class="brand-text">A.J. Beckett</span>
     </a>
 
     <div class="nav-quick-links" aria-label="Quick links">
@@ -1211,7 +1210,7 @@ footer .container{
   </div>
 </nav>
 
-<header class="hero home-hero">
+<header class="hero">
   <div class="container hero-inner">
     <div class="hero-copy">
       <h1>Stories about connection, desire, and the moments that change everything.</h1>
@@ -1250,7 +1249,7 @@ footer .container{
 
       <div class="series-grid">
 
-        <article id="becoming-book" class="book-card">
+        <article class="book-card">
           <div class="book-image">
             <img src="becoming_cover_web_2.jpg" alt="Becoming book cover">
           </div>
@@ -1351,7 +1350,7 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
 
           <div class="book-actions">
   <a href="#contact" class="btn btn-primary" onclick="gtag('event','click_rebuilding_join_list');">Get Updates</a>
-  <a href="#becoming-book" class="btn btn-soft" onclick="gtag('event','click_rebuilding_book_one');">Book One</a>
+  <a href="#becoming-details" class="btn btn-soft" onclick="gtag('event','click_rebuilding_book_one');">Book One</a>
 </div>
           </div>
         </article>
@@ -1361,7 +1360,7 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
     </div>
   </section>
 
- <section id="reader-reactions" class="reader-reactions">
+ <section class="reader-reactions">
   <div class="container">
     <p class="section-kicker">Reader reactions</p>
     <h2>What readers are saying about <em>Becoming</em></h2>
@@ -1401,6 +1400,43 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
   <section id="becoming-details" class="info-band">
     <div class="container">
       <div class="info-card">
+        <p class="book-label" style="margin-bottom:.45rem;">About Becoming</p>
+        <h3><em>Becoming</em></h3>
+
+        <p>
+          Fall 1996<br>Columbia, South Carolina<br>Harlow University 
+        </p>
+
+        <p>
+  Shelby spent eighteen years under the roof of a mother who believed love meant correction.
+
+  Stand up straight. Be proper. Smile more. Speak less.
+</p>
+
+<p>
+  College is her first chance to find out who she is without someone adjusting her.
+</p>
+
+<p>
+  Tanner has a plan for everything. Pre-law track, swim team captain, a future built on discipline and focus. He’s spent years making sure nothing knocks him off course.
+</p>
+
+<p>
+  The connection between them is immediate and terrifying in completely different ways.
+</p>
+
+<p>
+  Shelby has spent her life wondering whether she’s worthy of being loved. Tanner has spent his life avoiding anything that might derail the future he’s worked so hard to build.
+</p>
+
+<p>
+  Walking away should be easy. It isn’t.
+</p>
+
+<p>
+  <em>Becoming</em> is a dual-POV story of first love, finding yourself, emotional intimacy, unforgettable friendships, sharp banter, late-night adventures, and the kind of slow-burn tension that earns every single page.
+</p>
+
         <div class="playlist-callout">
           <p>
             For the full Harlow 1996 mood, listen to the official <em>Becoming</em> playlist.
@@ -1426,7 +1462,6 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
   <p><strong>Order <em>Becoming</em> now.</strong></p>
   <p>Signed Harlow Editions and standard paperback and hardcover copies are available directly from A.J. Beckett for U.S. shipping.</p>
   <p>Paperback, hardcover, and Kindle editions are available through Amazon for U.S. and international readers.</p>
-  <a class="btn btn-primary" href="/order">Order Becoming</a>
   
 </div>
 
@@ -1529,7 +1564,6 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
       <img src="logo_web.webp" alt="Monte Sano Press" class="footer-logo">
     </a>
   </div>
-<div class="legacy-footer-link"><a href="/legacy/">Previous site (archive)</a></div>
 </footer>
 
 <script>
