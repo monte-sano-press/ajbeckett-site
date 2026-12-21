@@ -1295,6 +1295,16 @@ footer .container{
   .format-character-art{height:173px;width:102px}
   .order-collectible-inner{grid-template-columns:1fr;padding:1rem}
 }
+
+/* Highlight the bookseller information on the order page. */
+.s-band .detail-box.bookseller-box {
+  background: #24384d;
+  border-color: #40576c;
+  color: #fff4e8;
+}
+.s-band .bookseller-box h4 { color: #fff4e8; }
+.s-band .bookseller-box a { color: #ff8c7e; }
+.s-band .bookseller-box a:focus-visible { outline-color: #ff8c7e; }
 </style>
 <link rel="stylesheet" href="/glacier-theme.css?v=stacked-stickers">
 </head>
@@ -1424,31 +1434,6 @@ footer .container{
     </p>
   </div>
 
-  <div class="hero-bottom-row">
-    <div class="hero-release-copy">
-      <p class="release-line">
-        Order <em>Becoming</em> Now
-      </p>
-
-      <p class="format-line">
-        Paperback, hardcover, and Kindle editions available for order now.<br>
-      </p>
-    </div>
-
-    <div class="hero-actions">
-      <a href="#order-options"
-         class="btn btn-primary"
-         onclick="gtag('event','click_choose_order_option_top');">
-        See Order Options
-      </a>
-
-      <a href="/read"
-         class="btn btn-soft"
-         onclick="gtag('event','click_read_chapter_order_top');">
-        Read Chapter One
-      </a>
-    </div>
-  </div>
       </div>
     </div>
   </header>
