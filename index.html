@@ -1146,6 +1146,31 @@ footer .container{
   #becoming-details .playlist-scene{max-width:300px;margin:0 auto}
   #becoming-details .playlist-copy .btn{width:100%;justify-content:center}
 }
+
+/* The true story behind Becoming */
+.true-story-section { padding: clamp(2.5rem, 5vw, 5rem) 0; scroll-margin-top: 100px; }
+.true-story-card {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  padding: clamp(1.4rem, 3.5vw, 3.5rem);
+  border: 1px solid #d8cbbd;
+  border-radius: 24px;
+  background: #fff4e8;
+  color: #132035;
+}
+.true-story-photo { margin: 0; }
+.true-story-photo img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.true-story-photo figcaption { margin-top: .75rem; color: #354b62; font-size: .9rem; text-align: center; }
+.true-story-copy h2 { margin: .35rem 0 1rem; font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.1; }
+.true-story-copy p:not(.book-label) { color: #354b62; line-height: 1.65; margin: 0 0 1rem; }
+.true-story-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+@media (max-width: 700px) {
+  .true-story-card { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; }
+  .true-story-actions { flex-direction: column; }
+  .true-story-actions .btn { width: 100%; text-align: center; }
+}
 </style>
 <link rel="stylesheet" href="/glacier-theme.css?v=stacked-stickers">
 </head>
@@ -1383,6 +1408,27 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
       
       </div>
 
+    </div>
+  </section>
+
+  <section id="true-story" class="true-story-section" aria-labelledby="true-story-heading">
+    <div class="container">
+      <div class="true-story-card">
+        <figure class="true-story-photo">
+          <img src="/becoming-true-story.JPG" alt="A.J. Beckett and his wife Monica on their wedding day" loading="lazy" decoding="async">
+          <figcaption>The real-life love story behind <em>Becoming</em>.</figcaption>
+        </figure>
+        <div class="true-story-copy">
+          <p class="book-label">Based on a true love story</p>
+          <h2 id="true-story-heading">Before <em>Becoming</em>, There Was Us</h2>
+          <p><em>Becoming</em> is the fictionalized true story of how my wife and I met our freshman year of college.</p>
+          <p>The names and some details have changed, but the excitement of first love, the pressure of parental expectations, and the friendships we found along the way were very real.</p>
+          <div class="true-story-actions">
+            <a href="/read" class="btn btn-primary">Read Chapter One</a>
+            <a href="/order" class="btn btn-soft">Order Becoming</a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
