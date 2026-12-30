@@ -1450,4 +1450,62 @@ document.addEventListener('click',closeMenu);
 menu.addEventListener('click',e=>e.stopPropagation());
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();toggle.focus()}});
 </script>
+
+<script>
+(function(){
+  const fired = new Set();
+
+  function sendEvent(name, extra){
+    if (fired.has(name)) return;
+    fired.add(name);
+    if (typeof gtag === 'function') {
+      gtag('event', name, Object.assign({
+        page_title: 'Original Cover Sale',
+        page_location: window.location.href
+      }, extra || {}));
+    }
+  }
+
+  function watch(selector, eventName, threshold){
+    const el = document.querySelector(selector);
+    if (!el || !('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting && entry.intersectionRatio >= threshold) {
+          sendEvent(eventName);
+          observer.disconnect();
+        }
+      });
+    }, { threshold: threshold });
+    observer.observe(el);
+  }
+
+  function trackOptionEngagement(selector, eventName){
+    const option = document.querySelector(selector);
+    if (!option) return;
+    function fire(method){
+      sendEvent(eventName, { interaction_method: method });
+    }
+    option.addEventListener('mouseenter', function(){ fire('mouse_hover'); });
+    option.addEventListener('focusin', function(){ fire('keyboard_focus'); });
+  }
+
+  [8, 15, 30, 60].forEach(function(seconds){
+    setTimeout(function(){
+      sendEvent('original_stayed_' + seconds + '_seconds', {seconds_on_page: seconds});
+    }, seconds * 1000);
+  });
+
+  watch('.sale-hero', 'view_original_hero', 0.35);
+  watch('#shop', 'view_original_shop', 0.25);
+  watch('#true-story', 'view_original_true_story', 0.35);
+  const editions = ['harlow_paperback', 'signed_paperback', 'harlow_hardcover', 'signed_hardcover'];
+  editions.forEach(function(edition, index){
+    const selector = '.sale-grid .sale-edition:nth-child(' + (index + 1) + ')';
+    watch(selector, 'view_original_' + edition + '_option', 0.45);
+    trackOptionEngagement(selector, 'engage_original_' + edition + '_option');
+  });
+  // Checkout clicks are tracked by the four existing checkout link handlers.
+})();
+</script>
 </body></html>
