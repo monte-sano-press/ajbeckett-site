@@ -108,7 +108,7 @@
         const rect = chapter.getBoundingClientRect();
         const pct = Math.min(100, Math.max(0, (innerHeight - rect.top) / Math.max(1, rect.height) * 100));
         [25,50,75,90].forEach(n => {
-          if (pct >= n) once('chapter:' + n, 'section_view', {section_id:'chapter_progress', progress_percent:n});
+          if (pct >= n) once('chapter:' + n, 'read_chapter_' + n, {progress_percent:n});
         });
       };
       window.addEventListener('scroll', progress, {passive:true});
