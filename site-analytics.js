@@ -16,7 +16,7 @@
   };
   window.siteAnalytics = {emit};
   const slug = s => (s || '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 70);
-  const sectionSelectors = 'header.hero, .home-hero, .preorder-hero, .read-hero, .wholesale-hero, .thank-you-hero, main section, body > section, #books, #about, #authors, #contact, #true-story, #reader-reactions, #becoming-details';
+  const sectionSelectors = 'header.hero, .home-hero, .preorder-hero, .read-hero, .wholesale-hero, .bookclub-hero, .thank-you-hero, main section, body > section, #books, #about, #authors, #contact, #true-story, #reader-reactions, #becoming-details';
   const sections = [...new Set(document.querySelectorAll(sectionSelectors))];
   const cards = [...document.querySelectorAll('.option-card, .edition-card, .bundle-card, .kindle-card, .sale-edition')];
   function cardId(card) {
@@ -30,11 +30,20 @@
   const targets = new Map();
   sections.forEach((section, i) => {
     const heading = section.querySelector('h1,h2,h3');
-    const id = section.id || slug(heading && heading.textContent) || 'section_' + (i + 1);
+    const id = section.id || (section.matches('.bookclub-hero') ? 'hero' : '') || slug(heading && heading.textContent) || 'section_' + (i + 1);
     // Observe the heading for tall sections such as the chapter.
     const target = heading || section;
     if (!targets.has(target)) targets.set(target, {section_id: id});
   });
+  if (site === 'ajb' && page === 'index') {
+    document.querySelectorAll('#books .book-card').forEach(card => {
+      const title = card.querySelector('h3');
+      const book = slug(title && title.textContent);
+      if (title && ['becoming', 'rebuilding'].includes(book)) {
+        targets.set(title, {section_id: 'book', book_id: book});
+      }
+    });
+  }
   cards.forEach(card => {
     const edition = cardId(card);
     const params = {section_id: 'edition', edition};
@@ -58,13 +67,13 @@
     const observer = new IntersectionObserver(entries => entries.forEach(entry => {
       if (!entry.isIntersecting || entry.intersectionRatio < 0.15 || document.hidden) return;
       const p = targets.get(entry.target);
-      once('view:' + p.section_id + ':' + (p.edition || ''), 'section_view', p);
+      once('view:' + p.section_id + ':' + (p.edition || p.book_id || ''), 'section_view', p);
       observer.unobserve(entry.target);
     }), {threshold: 0.15});
     targets.forEach((_, el) => observer.observe(el));
     document.addEventListener('visibilitychange', () => {
       if (!document.hidden) targets.forEach((p, el) => {
-        if (!seen.has('view:' + p.section_id + ':' + (p.edition || ''))) {
+        if (!seen.has('view:' + p.section_id + ':' + (p.edition || p.book_id || ''))) {
           observer.unobserve(el); observer.observe(el);
         }
       });
@@ -78,7 +87,9 @@
     try { url = href ? new URL(href, location.href) : null; } catch (_) { return; }
     const card = el.closest('.option-card,.edition-card,.bundle-card,.kindle-card,.sale-edition');
     if (url && ['buy.stripe.com','checkout.stripe.com'].includes(url.hostname)) {
-      emit('begin_checkout', {edition: card ? cardId(card) : el.dataset.analyticsId || 'unknown',
+      const bundle = page === 'wholesale' && /^(harlow|bookstore)_(\d+)_copy_bundle$/.exec(el.dataset.analyticsId || '');
+      emit('begin_checkout', {edition: bundle ? (bundle[1] === 'harlow' ? 'harlow_paperback' : 'signed_paperback') : (card ? cardId(card) : el.dataset.analyticsId || 'unknown'),
+        ...(bundle ? {quantity: Number(bundle[2])} : {}),
         ...(site === 'ajb' ? {cover_version: page === 'original' ? 'original' : 'current'} : {}),
         transport_type: 'beacon'});
       return;
