@@ -395,10 +395,10 @@ footer{background:var(--dark);color:#b9dff0;border-top:1px solid rgba(255,255,25
 <span class="brand-graphic"><img src="/aj-beckett-header.svg?v=1" alt="A.J. Beckett, Romance Author"></span>
 </a>
 <div aria-label="Quick links" class="nav-quick-links">
-<a href="/#books" onclick="gtag('event','click_books_quick_nav_read');">
+<a href="/#books" data-analytics-id="books_quick_nav">
         Books
       </a>
-<a aria-label="A.J. Beckett on Instagram" class="nav-icon-link" href="https://www.instagram.com/ajbeckettwrites/" onclick="gtag('event','click_instagram_quick_nav_read');" rel="noopener noreferrer" target="_blank">
+<a aria-label="A.J. Beckett on Instagram" class="nav-icon-link" href="https://www.instagram.com/ajbeckettwrites/" data-analytics-id="instagram_quick_nav" rel="noopener noreferrer" target="_blank">
 <img alt="" class="nav-instagram-icon" src="instagram-icon.png"/>
 </a>
 </div>
@@ -408,29 +408,29 @@ footer{background:var(--dark);color:#b9dff0;border-top:1px solid rgba(255,255,25
 <span class="nav-toggle-line"></span>
 </button>
 <div class="nav-links" id="primary-navigation">
-<a href="/" onclick="gtag('event','click_home_menu_nav_read');">
+<a href="/" data-analytics-id="home_menu_nav">
         Home
       </a>
-<a href="/#books" onclick="gtag('event','click_books_menu_nav_read');">
+<a href="/#books" data-analytics-id="books_menu_nav">
         Books
       </a>
-<a href="/order" onclick="gtag('event','click_order_menu_nav_read');">
+<a href="/order" data-analytics-id="order_menu_nav">
         Order Becoming
       </a>
-<a aria-current="page" href="/read" onclick="gtag('event','click_read_chapter_menu_nav_read');">
+<a aria-current="page" href="/read" data-analytics-id="read_chapter_menu_nav">
         Read Chapter One
       </a>
-<a href="/bookclub" onclick="gtag('event','click_bookclub_menu_nav_read');">
+<a href="/bookclub" data-analytics-id="bookclub_menu_nav">
         Book Clubs
       </a>
-<a href="/#contact" onclick="gtag('event','click_updates_menu_nav_read');">
+<a href="/#contact" data-analytics-id="updates_menu_nav">
         Get Updates
       </a>
-<a aria-label="A.J. Beckett on Instagram" class="nav-icon-link nav-menu-instagram" href="https://www.instagram.com/ajbeckettwrites/" onclick="gtag('event','click_instagram_menu_nav_read');" rel="noopener noreferrer" target="_blank">
+<a aria-label="A.J. Beckett on Instagram" class="nav-icon-link nav-menu-instagram" href="https://www.instagram.com/ajbeckettwrites/" data-analytics-id="instagram_menu_nav" rel="noopener noreferrer" target="_blank">
 <img alt="" class="nav-instagram-icon" src="instagram-icon.png"/>
 <span>Instagram</span>
 </a>
-<a class="nav-business-link" href="/wholesale" onclick="gtag('event','click_wholesale_menu_nav_read');">
+<a class="nav-business-link" href="/wholesale" data-analytics-id="wholesale_menu_nav">
         Wholesale
       </a>
 </div>
@@ -441,7 +441,7 @@ footer{background:var(--dark);color:#b9dff0;border-top:1px solid rgba(255,255,25
 <p class="read-time">Chapter One · About 14 minutes</p><p class="sample-reassurance">
   No email required.
 </p>
-<div class="hero-actions"><a class="btn btn-primary" href="#chapter-one" onclick="gtag('event','click_start_reading_top');">Start Reading</a><a class="btn btn-soft" href="/order#order-options" onclick="gtag('event','click_order_read_top');">
+<div class="hero-actions"><a class="btn btn-primary" href="#chapter-one" data-analytics-id="start_reading_top">Start Reading</a><a class="btn btn-soft" href="/order#order-options" data-analytics-id="order_read_top">
   Order <em>Becoming</em>
 </a>
 </div>
@@ -460,10 +460,10 @@ footer{background:var(--dark);color:#b9dff0;border-top:1px solid rgba(255,255,25
     Order <em>Becoming</em> now to keep reading.
   </p>
 <div class="after-actions">
-<a class="btn btn-primary" href="/order#order-options" onclick="gtag('event','click_order_after_chapter');">
+<a class="btn btn-primary" href="/order#order-options" data-analytics-id="order_after_chapter">
   Order <em>Becoming</em>
 </a>
-<a class="btn btn-soft" href="/#contact" onclick="gtag('event','click_join_list_after_chapter');">
+<a class="btn btn-soft" href="/#contact" data-analytics-id="join_list_after_chapter">
       Get Updates
     </a>
 </div>
@@ -519,100 +519,8 @@ footer{background:var(--dark);color:#b9dff0;border-top:1px solid rgba(255,255,25
   });
 })();
 </script>
-<script>
-(function(){
-  const fired = new Set();
 
-  function sendEvent(name, extra){
-    if (fired.has(name)) return;
-    fired.add(name);
 
-    if (typeof gtag === 'function') {
-      gtag('event', name, Object.assign({
-        page_title: 'Read Chapter One of Becoming',
-        page_location: window.location.href
-      }, extra || {}));
-    }
-  }
-
-  function sendTimedEvent(name, seconds){
-    sendEvent(name, { seconds_on_page: seconds });
-  }
-
-  setTimeout(function(){
-    sendTimedEvent('read_stayed_5_seconds', 5);
-  }, 5000);
-
-  setTimeout(function(){
-    sendTimedEvent('read_stayed_15_seconds', 15);
-  }, 15000);
-
-  setTimeout(function(){
-    sendTimedEvent('read_stayed_30_seconds', 30);
-  }, 30000);
-
-  setTimeout(function(){
-    sendTimedEvent('read_stayed_60_seconds', 60);
-  }, 60000);
-
-  setTimeout(function(){
-    sendTimedEvent('read_stayed_120_seconds', 120);
-  }, 120000);
-
-  function checkScrollDepth(){
-    const scrollTop = window.scrollY || document.documentElement.scrollTop;
-    const windowHeight = window.innerHeight;
-    const documentHeight = Math.max(
-      document.body.scrollHeight,
-      document.documentElement.scrollHeight
-    );
-
-    const percent = ((scrollTop + windowHeight) / documentHeight) * 100;
-
-    if (percent >= 25) sendEvent('read_chapter_25');
-    if (percent >= 50) sendEvent('read_chapter_50');
-    if (percent >= 75) sendEvent('read_chapter_75');
-    if (percent >= 90) sendEvent('read_chapter_90');
-  }
-
-  window.addEventListener('scroll', checkScrollDepth, { passive: true });
-  window.addEventListener('load', checkScrollDepth);
-
-  const chapterOne = document.getElementById('chapter-one');
-
-  if (chapterOne && 'IntersectionObserver' in window) {
-    const chapterObserver = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if (entry.isIntersecting) {
-          sendEvent('read_started_chapter');
-          chapterObserver.disconnect();
-        }
-      });
-    }, {
-      threshold: 0.2
-    });
-
-    chapterObserver.observe(chapterOne);
-  }
-
-  const afterChapter = document.querySelector('.after-chapter');
-
-  if (afterChapter && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if (entry.isIntersecting) {
-          sendEvent('read_chapter_finished');
-          observer.disconnect();
-        }
-      });
-    }, {
-      threshold: 0.35
-    });
-
-    observer.observe(afterChapter);
-  }
-})();
-</script>
-<script src="/ajb-engagement.js" data-page="read"></script>
+<script src="/site-analytics.js" data-site="ajb" data-page="read"></script>
 </body>
 </html>

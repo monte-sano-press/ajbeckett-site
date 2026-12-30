@@ -1223,7 +1223,7 @@ footer .container{
 
     <div class="nav-quick-links" aria-label="Quick links">
       <a href="#books"
-         onclick="gtag('event','click_books_quick_nav_home');">
+         data-analytics-id="books_quick_nav">
         Books
       </a>
 
@@ -1232,7 +1232,7 @@ footer .container{
          rel="noopener noreferrer"
          class="nav-icon-link"
          aria-label="A.J. Beckett on Instagram"
-         onclick="gtag('event','click_instagram_quick_nav_home');">
+         data-analytics-id="instagram_quick_nav">
         <img src="instagram-icon.png" alt="" class="nav-instagram-icon">
       </a>
     </div>
@@ -1252,32 +1252,32 @@ footer .container{
     <div class="nav-links" id="primary-navigation">
       <a href="/"
          aria-current="page"
-         onclick="gtag('event','click_home_menu_nav_home');">
+         data-analytics-id="home_menu_nav">
         Home
       </a>
 
       <a href="#books"
-         onclick="gtag('event','click_books_menu_nav_home');">
+         data-analytics-id="books_menu_nav">
         Books
       </a>
 
       <a href="/order"
-         onclick="gtag('event','click_order_menu_nav_home');">
+         data-analytics-id="order_menu_nav">
         Order Becoming
       </a>
 
       <a href="/read"
-         onclick="gtag('event','click_read_chapter_menu_nav_home');">
+         data-analytics-id="read_chapter_menu_nav">
         Read Chapter One
       </a>
 
       <a href="/bookclub"
-         onclick="gtag('event','click_bookclub_menu_nav_home');">
+         data-analytics-id="bookclub_menu_nav">
         Book Clubs
       </a>
 
       <a href="#contact"
-         onclick="gtag('event','click_updates_menu_nav_home');">
+         data-analytics-id="updates_menu_nav">
         Get Updates
       </a>
 
@@ -1286,14 +1286,14 @@ footer .container{
          rel="noopener noreferrer"
          class="nav-icon-link nav-menu-instagram"
          aria-label="A.J. Beckett on Instagram"
-         onclick="gtag('event','click_instagram_menu_nav_home');">
+         data-analytics-id="instagram_menu_nav">
         <img src="instagram-icon.png" alt="" class="nav-instagram-icon">
         <span>Instagram</span>
       </a>
 
       <a href="/wholesale"
          class="nav-business-link"
-         onclick="gtag('event','click_wholesale_menu_nav_home');">
+         data-analytics-id="wholesale_menu_nav">
         Wholesale
       </a>
     </div>
@@ -1307,17 +1307,17 @@ footer .container{
 
       <div class="hero-actions">
   <a href="/order" class="btn btn-primary"
-     onclick="gtag('event','click_order_becoming_hero');">
+     data-analytics-id="order_becoming_hero">
     Order Becoming
   </a>
 
   <a href="/read" class="btn btn-soft"
-     onclick="gtag('event','click_read_chapter_hero');">
+     data-analytics-id="read_chapter_hero">
     Read Chapter One
   </a>
 
   <a href="#contact" class="btn btn-soft"
-     onclick="gtag('event','click_join_list_hero');">
+     data-analytics-id="join_list_hero">
     Get Updates
   </a>
 </div>
@@ -1379,7 +1379,7 @@ footer .container{
        <div class="book-actions becoming-actions">
   <a href="/order#order-options"
      class="btn btn-primary"
-     onclick="gtag('event','click_becoming_order_card');">
+     data-analytics-id="becoming_order_card">
     Order Becoming
   </a>
 
@@ -1387,13 +1387,13 @@ footer .container{
      class="btn btn-soft"
      target="_blank"
      rel="noopener noreferrer"
-     onclick="gtag('event','click_becoming_kindle_card');">
+     data-analytics-id="becoming_kindle_card">
     Kindle Store
   </a>
 
   <a href="/read"
      class="btn btn-soft"
-     onclick="gtag('event','click_read_chapter_bookcard');">
+     data-analytics-id="read_chapter_bookcard">
     Read Chapter One
   </a>
 </div>
@@ -1403,7 +1403,7 @@ footer .container{
      target="_blank"
      rel="noopener noreferrer"
      class="goodreads-btn"
-     onclick="gtag('event','click_goodreads_becoming');"
+     data-analytics-id="goodreads_becoming"
      aria-label="Add Becoming on Goodreads">
     <img src="goodreads_logo.png" alt="Add Becoming to Goodreads">
   </a>
@@ -1439,8 +1439,8 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
                     </p>
 
           <div class="book-actions">
-  <a href="#contact" class="btn btn-primary" onclick="gtag('event','click_rebuilding_join_list');">Get Updates</a>
-  <a href="#becoming-book" class="btn btn-soft" onclick="gtag('event','click_rebuilding_book_one');">Book One</a>
+  <a href="#contact" class="btn btn-primary" data-analytics-id="rebuilding_join_list">Get Updates</a>
+  <a href="#becoming-book" class="btn btn-soft" data-analytics-id="rebuilding_book_one">Book One</a>
 </div>
           </div>
         </article>
@@ -1520,7 +1520,7 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
             <a href="https://open.spotify.com/playlist/03P1mil9mD2tb0NPvKwnNP"
                target="_blank" rel="noopener noreferrer"
                class="btn btn-soft playlist-btn"
-               onclick="gtag('event','click_becoming_spotify_playlist_about');">
+               data-analytics-id="becoming_spotify_playlist_about">
               <img src="spotify-icon.png" alt="" class="spotify-icon">
               Listen on Spotify
             </a>
@@ -1573,7 +1573,7 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
             <input type="text" name="_gotcha" style="display:none">
             <input type="hidden" name="_subject" value="New e-mail from the A.J. Beckett website">
 
-            <button type="submit" class="btn btn-primary" onclick="gtag('event','submit_contact_form');">
+            <button type="submit" class="btn btn-primary" data-analytics-id="submit_contact_form">
               Submit
             </button>
           </form>
@@ -1584,7 +1584,7 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
 </p>
 
           <div class="social-links">
-            <a href="https://www.instagram.com/ajbeckettwrites/" target="_blank" rel="noopener noreferrer" class="social-btn" onclick="gtag('event','click_instagram'); setTimeout(() => window.open(this.href, '_blank'), 150); return false;">
+            <a href="https://www.instagram.com/ajbeckettwrites/" target="_blank" rel="noopener noreferrer" class="social-btn" data-analytics-id="instagram" onclick=" setTimeout(() => window.open(this.href, '_blank'), 150); return false;">
               <img src="instagram-icon.png" alt="Instagram icon">
               <span>Instagram</span>
             </a>
@@ -1692,7 +1692,8 @@ Rebuilding is a dual-POV story about triumph over grief, self-discovery, and the
 
 
 
-<script src="/ajb-engagement.js" data-page="index"></script>
+
+<script src="/site-analytics.js" data-site="ajb" data-page="index"></script>
 </body>
 </html>
 
