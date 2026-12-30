@@ -40,14 +40,12 @@
     const stop = () => { clearTimeout(timer); timer = null; };
     card.addEventListener('pointerenter', e => {
       if (e.pointerType === 'mouse') {
-        once('engage:' + edition + ':hover', 'engage', {element_id: edition, interaction_method: 'hover'});
         start('hover');
       }
     });
     card.addEventListener('pointerleave', stop);
     card.addEventListener('focusin', e => {
       if (!e.target.matches(':focus-visible')) return;
-      once('engage:' + edition + ':focus', 'engage', {element_id: edition, interaction_method: 'keyboard_focus'});
       start('keyboard_focus');
     });
     card.addEventListener('focusout', e => { if (!card.contains(e.relatedTarget)) stop(); });
@@ -72,6 +70,8 @@
       });
     });
   }
+  const heroLink = document.querySelector('.sale-hero .sale-button[href="#shop"]');
+  if (heroLink) heroLink.addEventListener('click', () => emit('cta_click', {element_id: 'hero_shop', destination: 'shop'}));
   const storyLink = document.querySelector('.story-shop-link');
   if (storyLink) storyLink.addEventListener('click', () => emit('cta_click', {element_id: 'story_shop', destination: 'shop'}));
   const milestones = [8, 15, 30, 60];
