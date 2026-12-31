@@ -879,11 +879,11 @@ footer .container{
         });
 
         if (typeof gtag === 'function') {
-          if(window.siteAnalytics) window.siteAnalytics.emit('share_action', {action:'shared'});
+          if(window.siteAnalytics) window.siteAnalytics.emit('thankyou_share_completed');
         }
       } catch (err) {
         if (typeof gtag === 'function') {
-          if(window.siteAnalytics) window.siteAnalytics.emit('share_action', {action:'cancelled'});
+          if(window.siteAnalytics) window.siteAnalytics.emit('thankyou_share_cancelled');
         }
       }
     } else {
@@ -895,7 +895,7 @@ footer .container{
         }
 
         if (typeof gtag === 'function') {
-          if(window.siteAnalytics) window.siteAnalytics.emit('share_action', {action:'copied'});
+          if(window.siteAnalytics) window.siteAnalytics.emit('thankyou_share_link_copied');
         }
       } catch (err) {
         window.location.href = shareUrl;
@@ -906,6 +906,6 @@ footer .container{
 </script>
   
 
-<script src="/site-analytics.js" data-site="ajb" data-page="thank_you"></script>
+<script src="/site-analytics-v2.js" data-site="ajb" data-page="thank_you"></script>
 </body>
 </html>
